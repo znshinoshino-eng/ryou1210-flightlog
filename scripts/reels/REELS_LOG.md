@@ -36,3 +36,4 @@
 - 2026-11-27 | regional-jr-passes-vs-japan-rail-pass | Don't buy the JR Pass yet | -
 - 2026-11-28 | green-cars-tokyo-local-jr-lines | The GREEN car tourists walk past | -
 - 2026-11-29 | year-end-new-year-trains-japan | Traveling at New Year? Book this | -
+- 2026-11-30 | where-to-stay-sapporo-first-trip | Where to stay in Sapporo? | -
