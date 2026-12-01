@@ -63,4 +63,4 @@ Why: onsen is the biggest "want next time" gap (27% did / 51% want), ski 2.9% â†
 - [x] Sendai and Matsushima from Tokyo: a Tohoku shinkansen day trip or one-night stay | sightseeing | japan -> sendai-matsushima-from-tokyo
 - [x] Walking the Nakasendo from Magome to Tsumago: trains in and out, the connecting bus and sending luggage ahead | sightseeing | japan -> nakasendo-magome-tsumago-walk
 - [x] Where to stay in Sapporo: Sapporo Station vs Odori vs Susukino, judged by trains, New Chitose access and the Snow Festival | first-trip | japan -> where-to-stay-sapporo-first-trip
-- [ ] Arriving in Japan, step by step: immigration, customs and Visit Japan Web at Narita, Haneda and Kansai | first-trip | japan
+- [x] Arriving in Japan, step by step: immigration, customs and Visit Japan Web at Narita, Haneda and Kansai | first-trip | japan -> arriving-in-japan-immigration-customs-visit-japan-web
