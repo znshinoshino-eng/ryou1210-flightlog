@@ -70,3 +70,12 @@
 - Fix rounds: 1. QA round 1 (first version ≤340px, `nav.site-nav a`, line-height 1.15) found: zh 關於我們 broke mid-word; rule also centred
   the language-menu links; one-line links lost height (38→30px). I also measured es still overflowing at 341–359px.
   → child selector, keep-all, no line-height, breakpoint 359px. Round 2 passed.
+
+## 2026-12-02
+- style.css (appended block "2026-12-02"): `@media (forced-colors: active)` — `.filters button[aria-pressed="true"]` gets
+  `forced-color-adjust: none; background: Highlight; color: HighlightText; border-color: Highlight`, and its `:focus-visible` outline
+  `CanvasText`; `.section-nav a[aria-current="true"]` gets `text-decoration: underline 3px; text-underline-offset: 6px`. No site.js / HTML change.
+- Commands: Playwright forced-colours screenshots (index after clicking a chip; himeji guide) before/after; focus check on selected chip
+  (light: outline rgb(0,0,0), dark: rgb(255,255,255)); qa_check.py before/after.
+- Fix rounds: 1. QA round 1 (sub-agent): `forced-color-adjust: none` also froze the focus outline at #f5c400 (1.64:1 on a white HC theme)
+  → added `outline-color: CanvasText` for the selected chip's focus.

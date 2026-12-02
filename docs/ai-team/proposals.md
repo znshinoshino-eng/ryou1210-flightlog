@@ -74,3 +74,12 @@ Baseline QA: 140 pages, 0 errors, 0 overflow at 360/390/1280, 0 axe rules (no re
 |---|---|---|---|---|---|---|
 | 1 | P2 | At 320px (WCAG reflow width / 400% zoom) 9 of 140 pages scroll sideways: 8 Spanish pages push the ES language button 37px off-screen (also at 341–359px); 1 EN h1 has a 6px-too-long word | style.css: ≤359px header links may wrap (`white-space: normal; word-break: keep-all`, child selector so the language list is untouched); ≤380px `overflow-wrap: break-word` on article h1–h3 | style.css | 320/340/350/359: 0 pages overflow; 360/390/720/1280: 0 measured differences; one-line links keep their height; QA 0 errors, axe 0 | es header 62→67px at <360 (two-line link); Kyoto h1 breaks mid-word at 320 (better than sideways scroll). Revert commit |
 | 2 | P2 | qa_check.py never tested 320px, so this went unnoticed | add 320px (overflow + JS errors only) | docs/ai-team/tools/qa_check.py | old CSS → flagged; new → 0 | run ~1.5 min longer. Revert commit |
+
+## 2026-12-02
+Baseline QA: see monitoring.md (no regressions expected; article-only commits since 11-28).
+
+| # | Pri | Problem (fact) | Plan | Files | Acceptance | Risk / rollback |
+|---|---|---|---|---|---|---|
+| 1 | P2 | In Windows High Contrast (forced colours) the selected filter chip and the current section link look unselected (state shown only by background / box-shadow, which forced colours remove) | `@media (forced-colors: active)`: selected chip `forced-color-adjust: none` + Highlight/HighlightText; current section link 3px underline | style.css | forced colours: selected chip filled, current section underlined (screenshots); normal mode: no change at all (media query does not match), QA 0 errors, axe 0 | only affects users with forced colours on. Revert commit |
+
+Only one change this run: no other fact-based problem found.

@@ -56,3 +56,6 @@ Small, safe design improvements to Flightlog Japan (style.css / site.js / shared
 
 ## 2026-11-28
 - Very narrow screens (320px, or a desktop zoomed to 400%): no page scrolls sideways any more. The Spanish "Sobre nosotros" menu link wraps onto two lines so the language button stays visible, and very long words in headings wrap.
+
+## 2026-12-02
+- Windows High Contrast mode: the selected guide filter (e.g. "Tokyo") and the current section in the menu bar are now marked (filled chip / underline). No change for everyone else.

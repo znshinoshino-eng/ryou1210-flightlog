@@ -105,3 +105,19 @@ No Lighthouse/real-device run this time.
 - Noted (article content, out of scope): tokyo-disney-resort-by-train has category tag "Sightseeing" but the meta line says "Transit guide".
 **Source**: WCAG 2.1 Understanding 1.4.10 Reflow (w3.org/WAI/WCAG21/Understanding/reflow), known criterion, not re-fetched this run (checked 2026-11-28 from prior knowledge).
 **Limits**: no real devices; headless Chromium fonts differ from Google Fonts (blocked), so widths can differ by a few px on real phones.
+
+## 2026-12-02
+**Looked at (own site, local headless Chromium, photos blocked)**
+- Top page, himeji-castle-day-trip-from-osaka-kyoto and arriving-in-japan-immigration-customs-visit-japan-web (both new since 11-28)
+  at 390×844 and 1280×800. Header, short answer, tables (3-column, fit), Klook box, sources: no layout problem.
+- Target size (WCAG 2.2 SC 2.5.8, 24×24 CSS px) on 6 pages × 390/1280, excluding inline links in text: all controls ≥24px
+  (smallest: breadcrumb "Articles" 50×24). No action.
+- Reduced motion: already handled (style.css `prefers-reduced-motion` rules). No action.
+- New angle: Windows High Contrast / forced colours (Playwright `forcedColors: 'active'`). Forced colours drop author background
+  colours and box-shadows. Result: (1) on the top page the selected filter chip ("All" or e.g. "Hakone & Fuji", `aria-pressed="true"`)
+  looks exactly like the unselected ones — the selection is shown only by a black background; (2) the current section in the dark
+  bar ("Sightseeing" on a Sightseeing guide, `aria-current="true"`) is shown only by colour + inset box-shadow, so it is not marked.
+  Everything else stays readable (borders on cards/short answer, link underlines, ✓ in the language menu).
+**Source**: WCAG 2.1 SC 1.4.11 Non-text Contrast / 1.4.1 Use of Color and MDN "forced-colors" media feature (system colours Highlight /
+  HighlightText; `forced-color-adjust: none`) — known references, not fetched this run (WebFetch not available in this session; checked 2026-12-02 from prior knowledge).
+**Limits**: emulated in headless Chromium, not a real Windows machine; no real devices.

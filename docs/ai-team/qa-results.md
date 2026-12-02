@@ -91,3 +91,20 @@ Round 1 problems (P2, fixed): zh "關於我 / 們" mid-word break (repro zh/inde
 height 38→30px (line-height 1.15). Cause: too-broad selector and line-height. Re-test round 2: all fixed.
 Remaining (P2, out of scope): where-to-stay-kyoto h1 wraps "Shijo/Kawaramac / hi" at 320 — needs `<wbr>` after "/" in article HTML (owner).
 **Verdict: 合格 (pass).**
+
+## 2026-12-02 — verdict: PASS (合格) after 1 fix round
+QA round 1 by an independent sub-agent (Agent tool): 条件付き合格.
+| Check | Result |
+|---|---|
+| qa_check.py (320/360/390/1280), 154 pages | exit 0, 0 errors, 0 warnings, axe 0 rules (same as baseline) |
+| Forced colours (light + dark, 390 + 1280): index chips | selected chip filled with Highlight; after clicking "Tokyo" it fills and "All" returns to normal |
+| Forced colours: himeji guide section bar | only "Sightseeing" (aria-current) underlined 3px |
+| Normal mode: 19 computed properties on every chip / section link vs HEAD style.css (4 pages, 2 themes, 390/1280, before/after click) | 16 combinations, 0 differences |
+
+Round 1 problem (P2, fixed): in forced colours the focus outline of the *selected* chip became fixed yellow #f5c400 (1.64:1 on a white
+high-contrast theme; HEAD used the system colour). Repro: index, forcedColors active + light, click "Tokyo", Shift+Tab, Tab.
+Cause: `forced-color-adjust: none` also stops the outline being re-coloured. Fix: `outline-color: CanvasText` on that chip's focus.
+Re-test (main session): outline rgb(0,0,0) light / rgb(255,255,255) dark, screenshot read (clear black ring); qa_check.py re-run: exit 0, 0 errors, axe 0.
+Not caused by this change (notes): section-bar hover is background-only in forced colours; `.calc .seg button[aria-pressed]` on the
+JR-pass calculator has the same background-only selected state → next-actions.
+Limits: emulated forced colours in headless Chromium, not real Windows; no real devices; no Lighthouse.

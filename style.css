@@ -765,3 +765,11 @@ article.post table.more-right:focus-visible { -webkit-mask-image: none; mask-ima
   /* (keep-all: Chinese 關於我們 stays whole; only links directly in the menu, not the language list) */
   nav.site-nav > a { white-space: normal; word-break: keep-all; text-align: center; }
 }
+
+/* ---------- 2026-12-02: Windows High Contrast (forced colours) shows which filter / section is selected ---------- */
+/* (forced colours drop background colours and box-shadows, so the selected chip and the current section looked unselected) */
+@media (forced-colors: active) {
+  .filters button[aria-pressed="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; border-color: Highlight; }
+  .filters button[aria-pressed="true"]:focus-visible { outline-color: CanvasText; }
+  .section-nav a[aria-current="true"] { text-decoration: underline 3px; text-underline-offset: 6px; }
+}
