@@ -65,3 +65,16 @@ Why: onsen is the biggest "want next time" gap (27% did / 51% want), ski 2.9% �
 - [x] Walking the Nakasendo from Magome to Tsumago: trains in and out, the connecting bus and sending luggage ahead | sightseeing | japan -> nakasendo-magome-tsumago-walk
 - [x] Where to stay in Sapporo: Sapporo Station vs Odori vs Susukino, judged by trains, New Chitose access and the Snow Festival | first-trip | japan -> where-to-stay-sapporo-first-trip
 - [x] Arriving in Japan, step by step: immigration, customs and Visit Japan Web at Narita, Haneda and Kansai | first-trip | japan -> arriving-in-japan-immigration-customs-visit-japan-web
+
+## New batch (added 2026-12-02; queue ran out after Himeji — only the Jan-gated cherry blossom line was left)
+Winter-first order. Klook fit noted where a registered product genuinely fits; otherwise publish with 0 links.
+- [x] Snow monkeys at Jigokudani by train from Tokyo: Nagano, bus, timing and tickets | sightseeing | japan -> snow-monkeys-jigokudani-by-train
+- [ ] Niseko by train and bus from Sapporo and New Chitose: routes, passes and winter timing | sightseeing | japan -> niseko-by-train-bus-from-sapporo (Klook: JR Hokkaido Rail Pass)
+- [ ] Kobe day trip from Osaka or Kyoto by train: Harborland, Kitano and the ropeway | sightseeing | kansai -> kobe-day-trip-from-osaka-kyoto
+- [ ] Matsumoto day trip from Tokyo: Azusa limited express, the castle and timing | sightseeing | tokyo -> matsumoto-day-trip-from-tokyo
+- [ ] Where to stay in Fukuoka for a first trip: Hakata vs Tenjin, judged by trains, airport access and Kyushu day trips | first-trip | japan -> where-to-stay-fukuoka-first-trip
+- [ ] Where to stay in Kanazawa for a first trip: Kanazawa Station vs Higashi Chaya, judged by trains, buses and luggage | first-trip | japan -> where-to-stay-kanazawa-first-trip
+- [ ] Nagasaki by Kamome shinkansen from Fukuoka: tickets, timing and what to see | sightseeing | japan -> nagasaki-by-kamome-from-fukuoka
+- [ ] Tokyo to Osaka: shinkansen vs plane vs night bus — which to book | getting-around | japan -> tokyo-to-osaka-shinkansen-vs-plane-vs-night-bus (Klook: Tokyo to Osaka shinkansen ticket)
+- [ ] Ghibli Museum tickets: how to buy and getting to Mitaka | sightseeing | tokyo -> ghibli-museum-tickets-mitaka
+- [ ] Watching sumo in Tokyo: buying tickets and getting to Ryogoku | sightseeing | tokyo -> sumo-tokyo-buying-tickets-ryogoku
