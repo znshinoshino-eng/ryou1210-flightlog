@@ -39,3 +39,4 @@
 - 2026-11-30 | where-to-stay-sapporo-first-trip | Where to stay in Sapporo? | -
 - 2026-12-01 | arriving-in-japan-immigration-customs-visit-japan-web | Landing in Japan? Do this first | -
 - 2026-12-02 | driving-in-japan-visitor-guide | Your IDP may not work in Japan | -
+- 2026-12-03 | local-buses-in-japan | Kyoto buses work opposite to Tokyo | -
