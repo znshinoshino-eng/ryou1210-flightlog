@@ -70,7 +70,7 @@ Why: onsen is the biggest "want next time" gap (27% did / 51% want), ski 2.9% â†
 Winter-first order. Klook fit noted where a registered product genuinely fits; otherwise publish with 0 links.
 - [x] Snow monkeys at Jigokudani by train from Tokyo: Nagano, bus, timing and tickets | sightseeing | japan -> snow-monkeys-jigokudani-by-train
 - [x] Niseko by train and bus from Sapporo and New Chitose: routes, passes and winter timing | sightseeing | japan -> niseko-by-train-bus-from-sapporo (Klook: JR Hokkaido Rail Pass)
-- [ ] Kobe day trip from Osaka or Kyoto by train: Harborland, Kitano and the ropeway | sightseeing | kansai -> kobe-day-trip-from-osaka-kyoto
+- [x] Kobe day trip from Osaka or Kyoto by train: Harborland, Kitano and the ropeway | sightseeing | kansai -> kobe-day-trip-from-osaka-kyoto
 - [ ] Matsumoto day trip from Tokyo: Azusa limited express, the castle and timing | sightseeing | tokyo -> matsumoto-day-trip-from-tokyo
 - [ ] Where to stay in Fukuoka for a first trip: Hakata vs Tenjin, judged by trains, airport access and Kyushu day trips | first-trip | japan -> where-to-stay-fukuoka-first-trip
 - [ ] Where to stay in Kanazawa for a first trip: Kanazawa Station vs Higashi Chaya, judged by trains, buses and luggage | first-trip | japan -> where-to-stay-kanazawa-first-trip
