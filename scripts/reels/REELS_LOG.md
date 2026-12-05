@@ -41,3 +41,4 @@
 - 2026-12-02 | driving-in-japan-visitor-guide | Your IDP may not work in Japan | -
 - 2026-12-03 | local-buses-in-japan | Kyoto buses work opposite to Tokyo | -
 - 2026-12-04 | haneda-terminals-1-2-3-guide | Flying Haneda? Check your terminal | -
+- 2026-12-05 | arriving-late-narita-haneda | Landing late at Narita or Haneda? | -
