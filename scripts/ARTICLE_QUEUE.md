@@ -71,10 +71,26 @@ Winter-first order. Klook fit noted where a registered product genuinely fits; o
 - [x] Snow monkeys at Jigokudani by train from Tokyo: Nagano, bus, timing and tickets | sightseeing | japan -> snow-monkeys-jigokudani-by-train
 - [x] Niseko by train and bus from Sapporo and New Chitose: routes, passes and winter timing | sightseeing | japan -> niseko-by-train-bus-from-sapporo (Klook: JR Hokkaido Rail Pass)
 - [x] Kobe day trip from Osaka or Kyoto by train: Harborland, Kitano and the ropeway | sightseeing | kansai -> kobe-day-trip-from-osaka-kyoto
-- [ ] Matsumoto day trip from Tokyo: Azusa limited express, the castle and timing | sightseeing | tokyo -> matsumoto-day-trip-from-tokyo
+- [x] Matsumoto day trip from Tokyo: Azusa limited express, the castle and timing | sightseeing | tokyo -> matsumoto-day-trip-from-tokyo
 - [ ] Where to stay in Fukuoka for a first trip: Hakata vs Tenjin, judged by trains, airport access and Kyushu day trips | first-trip | japan -> where-to-stay-fukuoka-first-trip
 - [ ] Where to stay in Kanazawa for a first trip: Kanazawa Station vs Higashi Chaya, judged by trains, buses and luggage | first-trip | japan -> where-to-stay-kanazawa-first-trip
 - [ ] Nagasaki by Kamome shinkansen from Fukuoka: tickets, timing and what to see | sightseeing | japan -> nagasaki-by-kamome-from-fukuoka
 - [ ] Tokyo to Osaka: shinkansen vs plane vs night bus — which to book | getting-around | japan -> tokyo-to-osaka-shinkansen-vs-plane-vs-night-bus (Klook: Tokyo to Osaka shinkansen ticket)
 - [ ] Ghibli Museum tickets: how to buy and getting to Mitaka | sightseeing | tokyo -> ghibli-museum-tickets-mitaka
 - [ ] Watching sumo in Tokyo: buying tickets and getting to Ryogoku | sightseeing | tokyo -> sumo-tokyo-buying-tickets-ryogoku
+
+
+## New batch (added 2026-12-04; queue runs out after Sumo on 2026-12-11)
+Winter-first order (Zao ski first), then the where-to-stay pattern. No registered Klook product fits any of these 12 — publish with 0 links.
+- [ ] Zao Onsen ski by train from Tokyo: Yamagata shinkansen, the bus up the mountain, lift tickets and timing | sightseeing | japan -> zao-onsen-ski-by-train-from-tokyo
+- [ ] Where to stay in Hiroshima for a first trip: Hiroshima Station vs Hondori, judged by trains, the Miyajima day trip and airport access | first-trip | japan -> where-to-stay-hiroshima-first-trip
+- [ ] Where to stay in Nagoya for a first trip: Nagoya Station vs Sakae, judged by trains, Centrair access and Takayama day trips | first-trip | japan -> where-to-stay-nagoya-first-trip
+- [ ] Where to stay in Sendai for a first trip: Sendai Station area, judged by shinkansen, the Matsushima day trip and airport access | first-trip | japan -> where-to-stay-sendai-first-trip
+- [ ] Koyasan by train from Osaka: Nankai lines, the World Heritage Ticket and the cable car | sightseeing | kansai -> koyasan-by-train-from-osaka
+- [ ] Ise-Shima by Kintetsu from Osaka or Nagoya: Ise Jingu, the Kintetsu Rail Pass and day-trip timing | sightseeing | japan -> ise-shima-by-kintetsu-from-osaka-nagoya
+- [ ] Shikoku by train from Okayama: Takamatsu and Matsuyama, the Seto-Ohashi line and which rail pass fits | sightseeing | japan -> shikoku-by-train-from-okayama
+- [ ] Amanohashidate by train from Kyoto or Osaka: Hashidate limited express, the bay and the chairlift, day-trip timing | sightseeing | kansai -> amanohashidate-by-train-from-kyoto-osaka
+- [ ] Tokyo Subway Ticket 24, 48 or 72 hours: which one pays off, where to buy it and where it doesn't work | getting-around | tokyo -> tokyo-subway-ticket-24-48-72-hour
+- [ ] Yokohama day trip from Tokyo by train: Minatomirai, Chinatown and the bay, which line and pass to use | sightseeing | tokyo -> yokohama-day-trip-from-tokyo
+- [ ] Uji day trip from Kyoto by train: Byodo-in, matcha and the river walk, JR vs Keihan | sightseeing | kansai -> uji-day-trip-from-kyoto
+- [ ] Aso and Kumamoto by train from Fukuoka: the Aso Boy, Kumamoto Castle and day-trip timing | sightseeing | japan -> aso-kumamoto-by-train-from-fukuoka
