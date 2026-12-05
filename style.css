@@ -773,3 +773,9 @@ article.post table.more-right:focus-visible { -webkit-mask-image: none; mask-ima
   .filters button[aria-pressed="true"]:focus-visible { outline-color: CanvasText; }
   .section-nav a[aria-current="true"] { text-decoration: underline 3px; text-underline-offset: 6px; }
 }
+
+/* 2026-12-05: JR Pass calculator pass-length buttons (7/14/21 days) — selected one marked in forced colours */
+@media (forced-colors: active) {
+  :root .calc .seg button[aria-pressed="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; border-color: Highlight; }
+  :root .calc .seg button[aria-pressed="true"]:focus-visible { outline-color: CanvasText; }
+}

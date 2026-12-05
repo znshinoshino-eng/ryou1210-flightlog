@@ -121,3 +121,11 @@ No Lighthouse/real-device run this time.
 **Source**: WCAG 2.1 SC 1.4.11 Non-text Contrast / 1.4.1 Use of Color and MDN "forced-colors" media feature (system colours Highlight /
   HighlightText; `forced-color-adjust: none`) — known references, not fetched this run (WebFetch not available in this session; checked 2026-12-02 from prior knowledge).
 **Limits**: emulated in headless Chromium, not a real Windows machine; no real devices.
+
+## 2026-12-05
+**Looked at (own site, local headless Chromium, photos blocked)**: top page and contactless-credit-card-trains-japan at 390/1280 (qa_check
+screenshots). There were no layout problems. Followed up next-actions #12: JR Pass calculator (6 languages) in forced colours (Playwright `forcedColors:'active'`,
+light + dark). Confirmed: once focus leaves, the selected pass length ("14 days", `aria-pressed="true"`) looks identical to 7/21 days, because
+the page's inline `<style>` marks it only by background. It's the same pattern as the 12-02 filter chips.
+**Source**: WCAG 2.1 SC 1.4.1 Use of Color / MDN forced-colors (system colours Highlight/HighlightText). These are known references and were not fetched this run (checked 2026-12-05).
+**Limits**: emulated in headless Chromium, not a real Windows machine.

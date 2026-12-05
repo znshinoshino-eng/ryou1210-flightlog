@@ -79,3 +79,11 @@
   (light: outline rgb(0,0,0), dark: rgb(255,255,255)); qa_check.py before/after.
 - Fix rounds: 1. QA round 1 (sub-agent): `forced-color-adjust: none` also froze the focus outline at #f5c400 (1.64:1 on a white HC theme)
   → added `outline-color: CanvasText` for the selected chip's focus.
+
+## 2026-12-05
+- style.css (appended block "2026-12-05"): `@media (forced-colors: active)` — `:root .calc .seg button[aria-pressed="true"]` gets
+  `forced-color-adjust: none; background: Highlight; color: HighlightText; border-color: Highlight`, and its `:focus-visible` gets `outline-color: CanvasText`.
+  There is no site.js or HTML change.
+- Commands: Playwright forced-colours measurement + screenshots (light/dark × 390/1280) before/after; qa_check.py before/after (sub-agent).
+- Fix rounds: 1. The first version without `:root` lost to the page's inline `<style>` (same specificity, later in source). The selected button showed
+  dark/yellow, which is nearly invisible on a black HC background. I added `:root` and re-measured: Highlight applied.

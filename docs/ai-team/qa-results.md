@@ -108,3 +108,10 @@ Re-test (main session): outline rgb(0,0,0) light / rgb(255,255,255) dark, screen
 Not caused by this change (notes): section-bar hover is background-only in forced colours; `.calc .seg button[aria-pressed]` on the
 JR-pass calculator has the same background-only selected state → next-actions.
 Limits: emulated forced colours in headless Chromium, not real Windows; no real devices; no Lighthouse.
+
+## 2026-12-05 — verdict: PASS (independent QA sub-agent)
+- qa_check.py: 160 pages, 0 overflow at 320/360/390/1280, 0 JS errors, 0 broken links, axe 0 rules, exit 0 (same as before the change).
+- Calculator (EN/DE/TH, 390/1280, keyboard Tab + Enter/Space): normal mode unchanged (dark bg + yellow text). In forced colours light, the
+  pressed button is Highlight navy with white text and a 3px black focus ring; in dark it is cyan with black text and a white ring. Other buttons are unchanged.
+  aria-pressed moves correctly, and the result updates (7→21 days with 2 trips). There were no page errors.
+- Problems: none. Note: headless Chromium reports Highlight with alpha 0.8 (emulation detail).

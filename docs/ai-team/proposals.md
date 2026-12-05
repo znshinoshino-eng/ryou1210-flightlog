@@ -83,3 +83,12 @@ Baseline QA: see monitoring.md (no regressions expected; article-only commits si
 | 1 | P2 | In Windows High Contrast (forced colours) the selected filter chip and the current section link look unselected (state shown only by background / box-shadow, which forced colours remove) | `@media (forced-colors: active)`: selected chip `forced-color-adjust: none` + Highlight/HighlightText; current section link 3px underline | style.css | forced colours: selected chip filled, current section underlined (screenshots); normal mode: no change at all (media query does not match), QA 0 errors, axe 0 | only affects users with forced colours on. Revert commit |
 
 Only one change this run: no other fact-based problem found.
+
+## 2026-12-05
+**P2 (chosen, 1 item): JR Pass calculator selected pass length invisible in forced colours**
+- Fact: in forced colours the selected 7/14/21-day button had the same colours as the others (measured: all rgb(255,255,255)/black, light HC).
+- Files: style.css (new `@media (forced-colors: active)` block). The inline style in the article pages was not touched.
+- Expected effect: Windows High Contrast users see which pass length the calculator uses. No change in normal mode.
+- Risk: the inline page style has equal specificity and comes later, so the rule needs `:root` in front to win (forced colours only).
+- Pass: only the pressed button uses Highlight/HighlightText in light and dark HC, the focus outline stays visible, and the calculator still works. qa_check shows 0 errors and axe 0 rules.
+- Rollback: `git revert <commit>`.

@@ -18,6 +18,7 @@
 10. P2 (optional): wrapped header link uses body line-height 1.7 (header 62→67px at <360 on es). A line-height only for wrapped links
    would need JS or a per-language rule; not worth it unless it looks wrong on a real phone.
 11. Note: qa_check.py now takes ~7–8 min (140 pages × 4 widths); use timeout 600 s or run in the background.
-12. P2 (next run candidate): JR-pass calculator `.calc .seg button[aria-pressed]` shows the selected option only by background → invisible in
-   forced colours (same fix pattern as 12-02: Highlight/HighlightText + CanvasText focus outline). Verify on the calculator pages first.
+12. Done 12-05: JR-pass calculator selected pass length is marked in forced colours (needed `:root` to beat the inline page style).
+14. P2 (next run candidate): look for other article-local inline <style> widgets that mark state only by colour/background (check new
+   interactive articles in forced colours). Also: calculator verdict box uses only a coloured left border, but its text states the result, so this is OK.
 13. P2 (minor): section-bar hover is background-only in forced colours (hover only; current item is now underlined). Low value.

@@ -59,3 +59,6 @@ Small, safe design improvements to Flightlog Japan (style.css / site.js / shared
 
 ## 2026-12-02
 - Windows High Contrast mode: the selected guide filter (e.g. "Tokyo") and the current section in the menu bar are now marked (filled chip / underline). No change for everyone else.
+
+## 2026-12-05
+- Windows High Contrast mode: the JR Pass calculator now shows which pass length (7, 14 or 21 days) is selected. Nothing changes for everyone else.
