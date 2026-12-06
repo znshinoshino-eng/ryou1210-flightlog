@@ -72,7 +72,7 @@ Winter-first order. Klook fit noted where a registered product genuinely fits; o
 - [x] Niseko by train and bus from Sapporo and New Chitose: routes, passes and winter timing | sightseeing | japan -> niseko-by-train-bus-from-sapporo (Klook: JR Hokkaido Rail Pass)
 - [x] Kobe day trip from Osaka or Kyoto by train: Harborland, Kitano and the ropeway | sightseeing | kansai -> kobe-day-trip-from-osaka-kyoto
 - [x] Matsumoto day trip from Tokyo: Azusa limited express, the castle and timing | sightseeing | tokyo -> matsumoto-day-trip-from-tokyo
-- [ ] Where to stay in Fukuoka for a first trip: Hakata vs Tenjin, judged by trains, airport access and Kyushu day trips | first-trip | japan -> where-to-stay-fukuoka-first-trip
+- [x] Where to stay in Fukuoka for a first trip: Hakata vs Tenjin, judged by trains, airport access and Kyushu day trips | first-trip | japan -> where-to-stay-fukuoka-first-trip
 - [ ] Where to stay in Kanazawa for a first trip: Kanazawa Station vs Higashi Chaya, judged by trains, buses and luggage | first-trip | japan -> where-to-stay-kanazawa-first-trip
 - [ ] Nagasaki by Kamome shinkansen from Fukuoka: tickets, timing and what to see | sightseeing | japan -> nagasaki-by-kamome-from-fukuoka
 - [ ] Tokyo to Osaka: shinkansen vs plane vs night bus — which to book | getting-around | japan -> tokyo-to-osaka-shinkansen-vs-plane-vs-night-bus (Klook: Tokyo to Osaka shinkansen ticket)
