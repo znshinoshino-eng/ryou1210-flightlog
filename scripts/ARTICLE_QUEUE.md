@@ -74,7 +74,7 @@ Winter-first order. Klook fit noted where a registered product genuinely fits; o
 - [x] Matsumoto day trip from Tokyo: Azusa limited express, the castle and timing | sightseeing | tokyo -> matsumoto-day-trip-from-tokyo
 - [x] Where to stay in Fukuoka for a first trip: Hakata vs Tenjin, judged by trains, airport access and Kyushu day trips | first-trip | japan -> where-to-stay-fukuoka-first-trip
 - [x] Where to stay in Kanazawa for a first trip: Kanazawa Station vs Higashi Chaya, judged by trains, buses and luggage | first-trip | japan -> where-to-stay-kanazawa-first-trip
-- [ ] Nagasaki by Kamome shinkansen from Fukuoka: tickets, timing and what to see | sightseeing | japan -> nagasaki-by-kamome-from-fukuoka
+- [x] Nagasaki by Kamome shinkansen from Fukuoka: tickets, timing and what to see | sightseeing | japan -> nagasaki-by-kamome-from-fukuoka
 - [ ] Tokyo to Osaka: shinkansen vs plane vs night bus — which to book | getting-around | japan -> tokyo-to-osaka-shinkansen-vs-plane-vs-night-bus (Klook: Tokyo to Osaka shinkansen ticket)
 - [ ] Ghibli Museum tickets: how to buy and getting to Mitaka | sightseeing | tokyo -> ghibli-museum-tickets-mitaka
 - [ ] Watching sumo in Tokyo: buying tickets and getting to Ryogoku | sightseeing | tokyo -> sumo-tokyo-buying-tickets-ryogoku
