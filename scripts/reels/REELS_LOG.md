@@ -43,3 +43,4 @@
 - 2026-12-04 | haneda-terminals-1-2-3-guide | Flying Haneda? Check your terminal | -
 - 2026-12-05 | arriving-late-narita-haneda | Landing late at Narita or Haneda? | -
 - 2026-12-06 | where-to-stay-fukuoka-first-trip | Fukuoka: stay in Hakata or Tenjin? | -
+- 2026-12-07 | where-to-stay-kanazawa-first-trip | Where to stay in Kanazawa? | -
