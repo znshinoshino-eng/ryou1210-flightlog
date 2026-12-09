@@ -62,3 +62,6 @@ Small, safe design improvements to Flightlog Japan (style.css / site.js / shared
 
 ## 2026-12-05
 - Windows High Contrast mode: the JR Pass calculator now shows which pass length (7, 14 or 21 days) is selected. Nothing changes for everyone else.
+
+## 2026-12-09
+- Printing a guide or saving it as a PDF: the hidden "Skip to content" link no longer prints over the text at the bottom of each page, the logo prints in black without the menus, and booking buttons print with readable text. Nothing changes on screen.

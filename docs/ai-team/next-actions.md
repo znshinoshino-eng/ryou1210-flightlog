@@ -19,6 +19,9 @@
    would need JS or a per-language rule; not worth it unless it looks wrong on a real phone.
 11. Note: qa_check.py now takes ~7–8 min (140 pages × 4 widths); use timeout 600 s or run in the background.
 12. Done 12-05: JR-pass calculator selected pass length is marked in forced colours (needed `:root` to beat the inline page style).
-14. P2 (next run candidate): look for other article-local inline <style> widgets that mark state only by colour/background (check new
+14. Done 12-09 (checked): only the JR-pass calculator has an inline <style> widget; handled 12-05. Was: look for other article-local inline <style> widgets that mark state only by colour/background (check new
    interactive articles in forced colours). Also: calculator verdict box uses only a coloured left border, but its text states the result, so this is OK.
 13. P2 (minor): section-bar hover is background-only in forced colours (hover only; current item is now underlined). Low value.
+15. Done 12-09: printing / Save as PDF — skip link no longer prints over text, header black without menus, booking-button text black.
+16. P2 (next run candidate, print): with backgrounds off, dark table header rows print pale grey (white text) — e.g. rail-passes table;
+   a print rule (header cells black text + bottom border) would fix it. Also top-page yellow jump buttons/"All" chip print yellow on white (low value: top page is rarely printed).

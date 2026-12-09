@@ -92,3 +92,12 @@ Only one change this run: no other fact-based problem found.
 - Risk: the inline page style has equal specificity and comes later, so the rule needs `:root` in front to win (forced colours only).
 - Pass: only the pressed button uses Highlight/HighlightText in light and dark HC, the focus outline stays visible, and the calculator still works. qa_check shows 0 errors and axe 0 rules.
 - Rollback: `git revert <commit>`.
+
+## 2026-12-09
+Baseline QA: 172 pages, 0 errors, 0 overflow at 320/360/390/1280, axe 0 rules (no regressions).
+
+| # | Pri | Problem (fact) | Plan | Files | Acceptance | Risk / rollback |
+|---|---|---|---|---|---|---|
+| 1 | P2 | Printed / saved-as-PDF guides: "Skip to content" prints over article text at the bottom of every page; header prints pale grey with useless menus; booking-button text near invisible | one `@media print` block: hide .skip-link, nav.site-nav, .section-nav; header static, logo black; sponsored buttons black text, no shadow/gloss | style.css | no "Skip to content" text in PDFs (EN/zh/index); no text covered; nothing but menu words removed; screen screenshots byte-identical; QA 0 errors, axe 0 | print only (menus not printed). Revert commit |
+
+Parked: dark table header rows printing pale without backgrounds (next-actions).

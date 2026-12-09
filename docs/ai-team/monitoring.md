@@ -24,9 +24,11 @@ Re-run tools/qa_check.py every run and compare with the last row. Any new error 
 | 2026-12-02 after | 154 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
 | 2026-12-05 before | 160 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
 | 2026-12-05 after | 160 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
+| 2026-12-09 before | 172 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
+| 2026-12-09 after | 172 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
 
 Watch items: new Spanish/long-word headings at 320px; axe should stay at 0 rules — any new rule is a regression; new translated pages (long menu words) for header overflow; new articles with wide tables;
-the "↑ Contents" button not covering content; forced colours (since 12-02): selected filter chip filled, current section underlined; (since 12-05) calculator selected pass length filled; the deploy run after each push (gh run list); the skip link stays hidden until Tab and is the first Tab stop;
+the "↑ Contents" button not covering content; forced colours (since 12-02): selected filter chip filled, current section underlined; (since 12-05) calculator selected pass length filled; the deploy run after each push (gh run list); (since 12-09) print/PDF: no "Skip to content" text in a printed guide (pdftotext); the skip link stays hidden until Tab and is the first Tab stop;
 scrolling tables (63 at 390px on 11-25) carry the right-edge fade until scrolled to the end, and never at 1280px.
 Overflow is checked at 360px too since 11-11 and at 320px (WCAG reflow) since 11-28 (counts before that are 390/1280 only). 3-column tables at 390px should all fit (0 overflowing since 11-08).
 Not monitored continuously — checks only run on the Wed/Sat schedule.

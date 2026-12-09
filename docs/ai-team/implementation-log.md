@@ -87,3 +87,10 @@
 - Commands: Playwright forced-colours measurement + screenshots (light/dark × 390/1280) before/after; qa_check.py before/after (sub-agent).
 - Fix rounds: 1. The first version without `:root` lost to the page's inline `<style>` (same specificity, later in source). The selected button showed
   dark/yellow, which is nearly invisible on a black HC background. I added `:root` and re-measured: Highlight applied.
+
+## 2026-12-09
+- style.css: appended `@media print` block (13 lines): `.skip-link {display:none}`; header `position: static; background: none; color: #000`;
+  `.brand, .brand span {color:#000}`; `nav.site-nav, .section-nav {display:none}`; `article.post a[rel~="sponsored"]` black text, no
+  text-shadow/box-shadow, `::before` gloss hidden. No HTML, site.js or article change.
+- Commands: Playwright page.pdf (A4, backgrounds off) before/after + pdftoppm, screen screenshots before/after (cmp: identical).
+- Result: JR passes guide PDF no longer has the skip link over text; header black; Klook button text black.

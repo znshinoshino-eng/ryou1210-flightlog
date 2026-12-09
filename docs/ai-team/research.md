@@ -129,3 +129,16 @@ light + dark). Confirmed: once focus leaves, the selected pass length ("14 days"
 the page's inline `<style>` marks it only by background. It's the same pattern as the 12-02 filter chips.
 **Source**: WCAG 2.1 SC 1.4.1 Use of Color / MDN forced-colors (system colours Highlight/HighlightText). These are known references and were not fetched this run (checked 2026-12-05).
 **Limits**: emulated in headless Chromium, not a real Windows machine.
+
+## 2026-12-09
+**Looked at (own site, local headless Chromium, photos blocked)**: top page, ghibli-museum-tickets-mitaka (new) and japan-rail-passes-worth-it at
+390/1280: no layout problem. Baseline qa_check: 172 pages, 0 errors, axe 0. Followed up next-actions #14: the only article-local inline
+`<style>` widget is the JR Pass calculator (6 languages), already handled 12-05 → closed.
+- New angle: printing / "Save as PDF" (travellers keep guides offline). Chromium print to A4 with backgrounds off (browser default):
+  (1) the hidden "Skip to content" link (position: fixed) printed at the bottom of EVERY page, on top of a line of article text
+  (pdftotext: "SkipClosed"; index printed it 11 times); (2) header logo/menus printed as pale grey (white text, background dropped) and the
+  menus are useless on paper; (3) Klook booking buttons printed as near-invisible white text with a shadow.
+- Also seen (not fixed): dark table header rows print as pale grey text without backgrounds; top-page yellow jump buttons/chips are yellow on white.
+**Source**: browser behaviour measured with Playwright page.pdf; MDN @media print / CSS paged media and the browser "Background graphics"
+  default (off) — known references, not fetched this run (checked 2026-12-09 from prior knowledge).
+**Limits**: headless Chromium only (Safari/Firefox print engines not tested); fonts differ from Google Fonts (blocked).

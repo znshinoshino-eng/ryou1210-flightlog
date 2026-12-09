@@ -779,3 +779,16 @@ article.post table.more-right:focus-visible { -webkit-mask-image: none; mask-ima
   :root .calc .seg button[aria-pressed="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; border-color: Highlight; }
   :root .calc .seg button[aria-pressed="true"]:focus-visible { outline-color: CanvasText; }
 }
+
+/* ---------- 2026-12-09: printing a guide / "Save as PDF" (browsers print without backgrounds by default) ---------- */
+@media print {
+  /* the hidden "Skip to content" link was printed at the bottom of every page, over a line of text */
+  .skip-link { display: none !important; }
+  /* white header text on a missing black background printed pale grey; menus are not usable on paper */
+  header.site-header { position: static; background: none; color: #000; }
+  .brand, .brand span { color: #000; }
+  nav.site-nav, .section-nav { display: none; }
+  /* booking buttons: white text printed almost invisible without the orange background */
+  article.post a[rel~="sponsored"] { color: #000 !important; text-shadow: none; box-shadow: none; }
+  article.post a[rel~="sponsored"]::before { display: none; }
+}

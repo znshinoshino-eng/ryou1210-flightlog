@@ -115,3 +115,14 @@ Limits: emulated forced colours in headless Chromium, not real Windows; no real 
   pressed button is Highlight navy with white text and a 3px black focus ring; in dark it is cyan with black text and a white ring. Other buttons are unchanged.
   aria-pressed moves correctly, and the result updates (7→21 days with 2 trips). There were no page errors.
 - Problems: none. Note: headless Chromium reports Highlight with alpha 0.8 (emulation detail).
+
+## 2026-12-09 — verdict: PASS (合格, independent QA sub-agent)
+| Check | Result |
+|---|---|
+| qa_check.py (320/360/390/1280), 172 pages | exit 0, 0 errors, 0 warnings, axe 0 rules (same as baseline) |
+| Print A4, backgrounds off and on: ghibli, rail passes, zh jr-pass-calculator, index | "Skip to content" text 1/2/3/11 → 0; page counts unchanged (7/6/4/24); no covered text; logo black; booking text black |
+| PDF text diff old vs new | only menu words (Articles, About, EN, section names) and skip-link text removed; article, tables, sources, footer kept |
+| Screen 390/1280, 4 pages | full-page screenshots byte-identical; computed styles of header/logo/nav/section bar/booking button/skip link identical; Tab shows skip link as before |
+Problems found: none caused by the change. Pre-existing P2 (print, backgrounds off): dark table header rows print pale grey; top-page yellow
+jump buttons/"All" chip yellow on white; booking-button arrow icon (background image) disappears → next-actions.
+Limits: headless Chromium print only; no real printers, Safari/Firefox not tested.
