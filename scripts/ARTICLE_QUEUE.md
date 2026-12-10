@@ -83,7 +83,7 @@ Winter-first order. Klook fit noted where a registered product genuinely fits; o
 ## New batch (added 2026-12-04; queue runs out after Sumo on 2026-12-11)
 Winter-first order (Zao ski first), then the where-to-stay pattern. No registered Klook product fits any of these 12 — publish with 0 links.
 - [x] Zao Onsen ski by train from Tokyo: Yamagata shinkansen, the bus up the mountain, lift tickets and timing | sightseeing | japan -> zao-onsen-ski-by-train-from-tokyo
-- [ ] Where to stay in Hiroshima for a first trip: Hiroshima Station vs Hondori, judged by trains, the Miyajima day trip and airport access | first-trip | japan -> where-to-stay-hiroshima-first-trip
+- [x] Where to stay in Hiroshima for a first trip: Hiroshima Station vs Hondori, judged by trains, the Miyajima day trip and airport access | first-trip | japan -> where-to-stay-hiroshima-first-trip
 - [ ] Where to stay in Nagoya for a first trip: Nagoya Station vs Sakae, judged by trains, Centrair access and Takayama day trips | first-trip | japan -> where-to-stay-nagoya-first-trip
 - [ ] Where to stay in Sendai for a first trip: Sendai Station area, judged by shinkansen, the Matsushima day trip and airport access | first-trip | japan -> where-to-stay-sendai-first-trip
 - [ ] Koyasan by train from Osaka: Nankai lines, the World Heritage Ticket and the cable car | sightseeing | kansai -> koyasan-by-train-from-osaka
