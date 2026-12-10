@@ -82,7 +82,7 @@ Winter-first order. Klook fit noted where a registered product genuinely fits; o
 
 ## New batch (added 2026-12-04; queue runs out after Sumo on 2026-12-11)
 Winter-first order (Zao ski first), then the where-to-stay pattern. No registered Klook product fits any of these 12 — publish with 0 links.
-- [ ] Zao Onsen ski by train from Tokyo: Yamagata shinkansen, the bus up the mountain, lift tickets and timing | sightseeing | japan -> zao-onsen-ski-by-train-from-tokyo
+- [x] Zao Onsen ski by train from Tokyo: Yamagata shinkansen, the bus up the mountain, lift tickets and timing | sightseeing | japan -> zao-onsen-ski-by-train-from-tokyo
 - [ ] Where to stay in Hiroshima for a first trip: Hiroshima Station vs Hondori, judged by trains, the Miyajima day trip and airport access | first-trip | japan -> where-to-stay-hiroshima-first-trip
 - [ ] Where to stay in Nagoya for a first trip: Nagoya Station vs Sakae, judged by trains, Centrair access and Takayama day trips | first-trip | japan -> where-to-stay-nagoya-first-trip
 - [ ] Where to stay in Sendai for a first trip: Sendai Station area, judged by shinkansen, the Matsushima day trip and airport access | first-trip | japan -> where-to-stay-sendai-first-trip
@@ -94,3 +94,19 @@ Winter-first order (Zao ski first), then the where-to-stay pattern. No registere
 - [ ] Yokohama day trip from Tokyo by train: Minatomirai, Chinatown and the bay, which line and pass to use | sightseeing | tokyo -> yokohama-day-trip-from-tokyo
 - [ ] Uji day trip from Kyoto by train: Byodo-in, matcha and the river walk, JR vs Keihan | sightseeing | kansai -> uji-day-trip-from-kyoto
 - [ ] Aso and Kumamoto by train from Fukuoka: the Aso Boy, Kumamoto Castle and day-trip timing | sightseeing | japan -> aso-kumamoto-by-train-from-fukuoka
+
+## New batch (added 2026-12-10; queue runs out after Aso/Kumamoto, around 2026-12-22)
+Winter-first order (Ginzan/Yamadera and Otaru first), then purchase-decision topics (sleeper train, Green Car, GranClass, Fuji-side seats, limited express tickets). Checked against the published articles on 2026-12-10: no overlap (the Hokkaido winter article already covers New Chitose–Sapporo and Snow Festival access, so those are not repeated; Kinosaki gets a dedicated deep-dive beyond its mention in the Kansai onsen roundup). No registered Klook product fits any of these 13 — publish with 0 links.
+- [ ] Ginzan Onsen and Yamadera by train from Sendai: winter day-trip timing, buses and tickets | sightseeing | japan -> ginzan-onsen-yamadera-from-sendai
+- [ ] Otaru day trip from Sapporo by train: the canal, music boxes and winter timing | sightseeing | japan -> otaru-day-trip-from-sapporo
+- [ ] Osaka Station and Umeda guide: JR vs Hankyu and Hanshin vs subway, exits, lockers and the airport bus | getting-around | kansai -> osaka-station-umeda-guide
+- [ ] Sunrise Seto and Sunrise Izumo: Japan's sleeper trains, how to book a berth and what it costs | getting-around | japan -> sunrise-seto-izumo-sleeper-train
+- [ ] Shinkansen Green Car vs ordinary seat: when the upgrade pays and when it doesn't | getting-around | japan -> shinkansen-green-car-vs-ordinary
+- [ ] GranClass on Tohoku and Hokuriku shinkansen: what you get and whether it's worth it | getting-around | japan -> granclass-tohoku-hokuriku-shinkansen
+- [ ] Mt Fuji-side shinkansen seats: which seat and direction, and how to reserve one | getting-around | japan -> mt-fuji-side-shinkansen-seats
+- [ ] Limited express tickets in Japan: Eki-net and e5489 ticketless vs station machines | getting-around | japan -> limited-express-tickets-japan
+- [ ] Chubu Centrair to Nagoya: Meitetsu μ-SKY vs regular trains, tickets and timing | getting-around | japan -> centrair-to-nagoya-meitetsu
+- [ ] Kinosaki Onsen by train from Kyoto or Osaka: the limited express, the onsen day pass and one-night timing | sightseeing | kansai -> kinosaki-onsen-by-train
+- [ ] Naoshima art islands by ferry from Uno or Takamatsu: ferry tickets, museum reservations and day-trip timing | sightseeing | japan -> naoshima-by-ferry-uno-takamatsu
+- [ ] Dazaifu by train from Fukuoka: Nishitetsu trains, Dazaifu Tenmangu and day-trip timing | sightseeing | japan -> dazaifu-by-train-from-fukuoka
+- [ ] Kawazu cherry blossom by train from Tokyo: Odoriko trains, timing and tickets — publish Jan 2027 or later; use official bloom information only, no forecasts | sightseeing | japan -> kawazu-cherry-blossom-by-train
