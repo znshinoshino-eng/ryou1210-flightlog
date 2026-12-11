@@ -47,3 +47,4 @@
 - 2026-12-08 | tokyo-to-osaka-shinkansen-vs-plane-vs-night-bus | Tokyo to Osaka: train or plane? | -
 - 2026-12-09 | night-bus-tokyo-osaka-kyoto | Tokyo to Osaka for ¥2,500? | -
 - 2026-12-10 | kyoto-station-guide | Kyoto Station has TWO sides | -
+- 2026-12-11 | where-to-stay-nagoya-first-trip | Nagoya: Station or Sakae? | -
