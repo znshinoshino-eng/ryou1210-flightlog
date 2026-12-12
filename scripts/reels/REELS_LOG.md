@@ -48,3 +48,4 @@
 - 2026-12-09 | night-bus-tokyo-osaka-kyoto | Tokyo to Osaka for ¥2,500? | -
 - 2026-12-10 | kyoto-station-guide | Kyoto Station has TWO sides | -
 - 2026-12-11 | where-to-stay-nagoya-first-trip | Nagoya: Station or Sakae? | -
+- 2026-12-12 | where-to-stay-sendai-first-trip | Visiting Sendai? Stay here | -
