@@ -101,3 +101,12 @@ Baseline QA: 172 pages, 0 errors, 0 overflow at 320/360/390/1280, axe 0 rules (n
 | 1 | P2 | Printed / saved-as-PDF guides: "Skip to content" prints over article text at the bottom of every page; header prints pale grey with useless menus; booking-button text near invisible | one `@media print` block: hide .skip-link, nav.site-nav, .section-nav; header static, logo black; sponsored buttons black text, no shadow/gloss | style.css | no "Skip to content" text in PDFs (EN/zh/index); no text covered; nothing but menu words removed; screen screenshots byte-identical; QA 0 errors, axe 0 | print only (menus not printed). Revert commit |
 
 Parked: dark table header rows printing pale without backgrounds (next-actions).
+
+## 2026-12-12
+Baseline QA: 179 pages, 0 errors, 0 overflow at 320/360/390/1280, axe 0 rules (no regressions).
+
+| # | Pri | Problem (fact) | Plan | Files | Acceptance | Risk / rollback |
+|---|---|---|---|---|---|---|
+| 1 | P2 | Printed / PDF guides: table header row prints pale grey (white text, background dropped); a header row can be left alone at the bottom of a page | `@media print`: th black text, no background, 2px black bottom border; tr `break-inside: avoid`; first row `break-after: avoid` | style.css | header text dark in PDFs; header kept with first row; words in PDFs unchanged; screen screenshots byte-identical; QA 0 errors, axe 0 | prints may gain a page where rows no longer split; dark header bar also gone with backgrounds on. Revert commit |
+
+Only one change: no other fact-based problem found. Parked: top-page yellow buttons printing yellow on white (low value).

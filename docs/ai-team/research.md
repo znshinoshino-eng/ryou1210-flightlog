@@ -142,3 +142,13 @@ the page's inline `<style>` marks it only by background. It's the same pattern a
 **Source**: browser behaviour measured with Playwright page.pdf; MDN @media print / CSS paged media and the browser "Background graphics"
   default (off) — known references, not fetched this run (checked 2026-12-09 from prior knowledge).
 **Limits**: headless Chromium only (Safari/Firefox print engines not tested); fonts differ from Google Fonts (blocked).
+
+## 2026-12-12
+**Looked at (own site, local headless Chromium, photos blocked)**: top page and contactless-credit-card-trains-japan (qa_check shots) and
+the new where-to-stay-nagoya-first-trip at 390/1280: no layout problem. Baseline qa_check: 179 pages, 0 errors, axe 0.
+- Followed up next-actions #16 (print): Playwright page.pdf A4, backgrounds off. Table header cells compute white text on rgb(27,29,32);
+  printed they come out pale grey (rasterized japan-rail-passes-worth-it p.2). Also the header row of that table was printed alone at the
+  bottom of page 2 with its rows on page 3. 144 of 163 table pages have no `<thead>`, so the header row is not repeated on the next page.
+**Source**: measured browser behaviour; CSS Fragmentation (break-inside / break-after) and MDN @media print — known references, not fetched
+  this run (checked 2026-12-12 from prior knowledge).
+**Limits**: headless Chromium A4 only; no Safari/Firefox/Letter; photos blocked so real page breaks differ.

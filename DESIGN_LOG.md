@@ -65,3 +65,6 @@ Small, safe design improvements to Flightlog Japan (style.css / site.js / shared
 
 ## 2026-12-09
 - Printing a guide or saving it as a PDF: the hidden "Skip to content" link no longer prints over the text at the bottom of each page, the logo prints in black without the menus, and booking buttons print with readable text. Nothing changes on screen.
+
+## 2026-12-12
+- Printing a guide or saving it as a PDF: table header rows now print in black with a firm line (they were pale grey), and a table's header row is no longer left alone at the bottom of a page. Nothing changes on screen.

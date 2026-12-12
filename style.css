@@ -792,3 +792,12 @@ article.post table.more-right:focus-visible { -webkit-mask-image: none; mask-ima
   article.post a[rel~="sponsored"] { color: #000 !important; text-shadow: none; box-shadow: none; }
   article.post a[rel~="sponsored"]::before { display: none; }
 }
+
+/* ---------- 2026-12-12: printed tables — header row readable without background colours ---------- */
+/* (white header text on a dropped dark background printed pale grey; black text + a firm line keeps it a header) */
+@media print {
+  article.post th, article.post th:first-child { background: none; color: #000; border-bottom: 2px solid #000; }
+  /* keep the header row with the first data row, and do not cut a row across two pages */
+  article.post tr { break-inside: avoid; }
+  article.post tr:first-child { break-after: avoid; }
+}

@@ -94,3 +94,10 @@
   text-shadow/box-shadow, `::before` gloss hidden. No HTML, site.js or article change.
 - Commands: Playwright page.pdf (A4, backgrounds off) before/after + pdftoppm, screen screenshots before/after (cmp: identical).
 - Result: JR passes guide PDF no longer has the skip link over text; header black; Klook button text black.
+
+## 2026-12-12
+- style.css: new `@media print` block at the end — `article.post th, article.post th:first-child { background:none; color:#000; border-bottom:2px solid #000 }`,
+  `article.post tr { break-inside: avoid }`, `article.post tr:first-child { break-after: avoid }`. No HTML, JS or article text changed.
+- Commands: qa_check.py (baseline, exit 0); Playwright page.pdf before/after on japan-rail-passes-worth-it, kansai-passes-compared, index
+  → th computed rgb(255,255,255)/rgb(27,29,32) → rgb(0,0,0)/transparent; page counts 6/8/25 unchanged; sorted words identical;
+  rail-passes table header moved from bottom of p.2 to p.3 with its rows.

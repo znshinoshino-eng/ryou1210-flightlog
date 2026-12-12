@@ -126,3 +126,15 @@ Limits: emulated forced colours in headless Chromium, not real Windows; no real 
 Problems found: none caused by the change. Pre-existing P2 (print, backgrounds off): dark table header rows print pale grey; top-page yellow
 jump buttons/"All" chip yellow on white; booking-button arrow icon (background image) disappears → next-actions.
 Limits: headless Chromium print only; no real printers, Safari/Firefox not tested.
+
+## 2026-12-12 — verdict: CONDITIONAL PASS (条件付き合格, independent QA sub-agent)
+| Check | Result |
+|---|---|
+| qa_check.py (320/360/390/1280), 179 pages | exit 0, 0 errors, 0 warnings, axe 0 rules (same as baseline) |
+| Screen 390/1280: index, en rail passes, en kansai, zh+de contactless | 10/10 full-page screenshots byte-identical; computed th styles identical |
+| Print A4, backgrounds off and on (6 pages incl. de, zh) | header text dark with 2px rule; sorted words identical in all 12 PDFs; no cut rows, no overlap/clipping; rail-passes header no longer alone at page bottom |
+| Page counts, all 163 table pages | 161 unchanged; 2 grew by one page (de contactless 8→9, fr rail passes 6→7) |
+Problem: P2 cosmetic — on those 2 pages the extra last page holds only the footer links and ©, because unsplit rows leave white space.
+Accepted (expected side effect). Notes: with backgrounds on, the dark header bar is also replaced by black text + rule (intended);
+mid-table group-header rows (th colspan) are not kept with the next row (pre-existing, not seen in tests).
+Limits: Chromium page.pdf only, A4 only, photos blocked.

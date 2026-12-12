@@ -23,5 +23,6 @@
    interactive articles in forced colours). Also: calculator verdict box uses only a coloured left border, but its text states the result, so this is OK.
 13. P2 (minor): section-bar hover is background-only in forced colours (hover only; current item is now underlined). Low value.
 15. Done 12-09: printing / Save as PDF — skip link no longer prints over text, header black without menus, booking-button text black.
-16. P2 (next run candidate, print): with backgrounds off, dark table header rows print pale grey (white text) — e.g. rail-passes table;
-   a print rule (header cells black text + bottom border) would fix it. Also top-page yellow jump buttons/"All" chip print yellow on white (low value: top page is rarely printed).
+16. Done 12-12: printed table header rows black text + rule; rows not split; header kept with first row. Still open (low value): top-page yellow jump buttons/"All" chip print yellow on white (low value: top page is rarely printed).
+17. P2 (print, minor): since 12-12, de contactless and fr rail-passes print one extra page holding only the footer; could shrink/hide footer nav in print if it matters.
+   Mid-table group-header rows (th colspan, contactless guide ×3 languages) are not kept with the next row (not seen happening).
