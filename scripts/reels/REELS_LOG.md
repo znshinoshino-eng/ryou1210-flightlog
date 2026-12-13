@@ -49,3 +49,4 @@
 - 2026-12-10 | kyoto-station-guide | Kyoto Station has TWO sides | -
 - 2026-12-11 | where-to-stay-nagoya-first-trip | Nagoya: Station or Sakae? | -
 - 2026-12-12 | where-to-stay-sendai-first-trip | Visiting Sendai? Stay here | -
+- 2026-12-13 | where-to-stay-hiroshima-first-trip | Hiroshima: Station or Hondori? | -
