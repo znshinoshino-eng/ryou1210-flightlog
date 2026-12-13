@@ -166,7 +166,7 @@ main.wrap { padding-top: 32px; padding-bottom: 72px; }
   border-radius: 3px;
   margin-bottom: 12px;
 }
-.post-card h2 {
+.post-card h2, .post-card h3 {
   margin: 0 0 8px;
   font-family: var(--display);
   font-weight: 700;
@@ -801,3 +801,8 @@ article.post table.more-right:focus-visible { -webkit-mask-image: none; mask-ima
   article.post tr { break-inside: avoid; }
   article.post tr:first-child { break-after: avoid; }
 }
+
+/* ---------- Author box (scripts/author_box.py) ---------- */
+.author-box { margin-top: 40px; padding: 14px 18px; border: 1px solid var(--rule); border-left: 4px solid var(--yellow); border-radius: var(--radius); font-size: 15px; }
+.author-box p { margin: 0 0 6px; }
+.author-box p:last-child { margin-bottom: 0; }
