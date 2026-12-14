@@ -65,10 +65,38 @@ def score(a, b, body_links):
     return s
 
 
-def block(lang, picks):
+def hero_alt(base, slug, cache):
+    """Alt text of the article's own hero image (same photo as the card thumb)."""
+    if slug not in cache:
+        page = base / "articles" / slug
+        alt = ""
+        if page.exists():
+            m = re.search(r'<img[^>]*\balt="([^"]+)"[^>]*\bwidth="1200"', page.read_text(encoding="utf-8"))
+            if m:
+                alt = html.unescape(m.group(1))
+        cache[slug] = alt
+    return cache[slug]
+
+
+def fill_index_alts(base, index, cards, cache):
+    """Give top-page card thumbnails the linked article's hero alt text."""
+    s = index.read_text(encoding="utf-8")
+    def repl(m):
+        alt = hero_alt(base, m.group(2), cache)
+        return m.group(1) + html.escape(alt, quote=True) + m.group(3) if alt else m.group(0)
+    new = re.sub(r'(<a class="post-card[^"]*" href="articles/([^"]+)"[^>]*>\s*'
+                 r'<img class="thumb" src="[^"]*" alt=")(" loading)', repl, s)
+    if new != s:
+        index.write_text(new, encoding="utf-8")
+        return 1
+    return 0
+
+
+def block(lang, picks, alts):
     items = []
     for c in picks:
-        img = (f'<img src="{c["thumb"]}" alt="" loading="lazy" width="720" height="405">' if c["thumb"] else "")
+        alt = html.escape(alts.get(c["slug"], ""), quote=True)
+        img = (f'<img src="{c["thumb"]}" alt="{alt}" loading="lazy" width="720" height="405">' if c["thumb"] else "")
         cat = f'<span class="rcat">{c["cat"]}</span>' if c["cat"] else ""
         items.append(f'      <a class="related-card" href="{c["slug"]}">{img}{cat}'
                      f'<span class="rtitle">{c["title"]}</span></a>')
@@ -83,8 +111,9 @@ def run(lang):
     if not index.exists():
         return 0
     cards = read_cards(index)
+    cache = {}
+    changed = fill_index_alts(base, index, cards, cache)
     inbound = {slug: 0 for slug in cards}
-    changed = 0
     for slug in sorted(cards):
         page = base / "articles" / slug
         if not page.exists():
@@ -103,7 +132,8 @@ def run(lang):
         if not picks:
             new = s_clean
         else:
-            new = re.sub(r'([ \t]*)<a class="back-link"', lambda m: "  " + block(lang, picks) + m.group(0), s_clean, count=1)
+            alts = {c["slug"]: hero_alt(base, c["slug"], cache) for c in picks}
+            new = re.sub(r'([ \t]*)<a class="back-link"', lambda m: "  " + block(lang, picks, alts) + m.group(0), s_clean, count=1)
         if new != s:
             page.write_text(new, encoding="utf-8")
             changed += 1

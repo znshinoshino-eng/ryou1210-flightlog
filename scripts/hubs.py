@@ -160,7 +160,10 @@ def card_data():
         excerpt = re.search(r'<p class="excerpt">(.*?)</p>', body, re.S)
         cat = re.search(r'<div class="cat">(.*?)</div>', body, re.S)
         clean = lambda m: html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else ""
+        page = root / "articles" / f"{slug}.html"
+        hero = re.search(r'<img[^>]*\balt="([^"]+)"[^>]*\bwidth="1200"', page.read_text(encoding="utf-8")) if page.exists() else None
         data[slug] = {"img": html.unescape(img.group(1)) if img else "",
+                      "alt": html.unescape(hero.group(1)) if hero else "",
                       "title": clean(title), "excerpt": clean(excerpt), "cat": clean(cat)}
     return data
 
@@ -201,7 +204,7 @@ def build(hub, cards):
                 continue
             items.append(
                 f'    <a class="post-card" href="../articles/{slug}.html">\n'
-                f'      <img class="thumb" src="{esc(c["img"])}" alt="" loading="lazy" width="720" height="405">\n'
+                f'      <img class="thumb" src="{esc(c["img"])}" alt="{esc(c["alt"])}" loading="lazy" width="720" height="405">\n'
                 f'      <div class="cat">{esc(c["cat"])}</div>\n'
                 f'      <h3>{esc(c["title"])}</h3>\n'
                 f'      <p class="excerpt">{esc(c["excerpt"])}</p>\n'
