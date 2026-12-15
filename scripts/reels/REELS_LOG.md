@@ -51,3 +51,4 @@
 - 2026-12-12 | where-to-stay-sendai-first-trip | Visiting Sendai? Stay here | -
 - 2026-12-13 | where-to-stay-hiroshima-first-trip | Hiroshima: Station or Hondori? | -
 - 2026-12-14 | narita-haneda-airport-hotels | Landing after the last train? | -
+- 2026-12-15 | taxis-in-japan | Stop doing this in Japanese taxis | -
