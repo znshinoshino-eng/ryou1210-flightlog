@@ -88,7 +88,7 @@ Winter-first order (Zao ski first), then the where-to-stay pattern. No registere
 - [x] Where to stay in Sendai for a first trip: Sendai Station area, judged by shinkansen, the Matsushima day trip and airport access | first-trip | japan -> where-to-stay-sendai-first-trip
 - [x] Koyasan by train from Osaka: Nankai lines, the World Heritage Ticket and the cable car | sightseeing | kansai -> koyasan-by-train-from-osaka
 - [x] Ise-Shima by Kintetsu from Osaka or Nagoya: Ise Jingu, the Kintetsu Rail Pass and day-trip timing | sightseeing | japan -> ise-shima-by-kintetsu-from-osaka-nagoya
-- [ ] Shikoku by train from Okayama: Takamatsu and Matsuyama, the Seto-Ohashi line and which rail pass fits | sightseeing | japan -> shikoku-by-train-from-okayama
+- [x] Shikoku by train from Okayama: Takamatsu and Matsuyama, the Seto-Ohashi line and which rail pass fits | sightseeing | japan -> shikoku-by-train-from-okayama
 - [ ] Amanohashidate by train from Kyoto or Osaka: Hashidate limited express, the bay and the chairlift, day-trip timing | sightseeing | kansai -> amanohashidate-by-train-from-kyoto-osaka
 - [ ] Tokyo Subway Ticket 24, 48 or 72 hours: which one pays off, where to buy it and where it doesn't work | getting-around | tokyo -> tokyo-subway-ticket-24-48-72-hour
 - [ ] Yokohama day trip from Tokyo by train: Minatomirai, Chinatown and the bay, which line and pass to use | sightseeing | tokyo -> yokohama-day-trip-from-tokyo
