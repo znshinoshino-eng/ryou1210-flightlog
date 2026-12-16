@@ -138,3 +138,16 @@ Problem: P2 cosmetic — on those 2 pages the extra last page holds only the foo
 Accepted (expected side effect). Notes: with backgrounds on, the dark header bar is also replaced by black text + rule (intended);
 mid-table group-header rows (th colspan) are not kept with the next row (pre-existing, not seen in tests).
 Limits: Chromium page.pdf only, A4 only, photos blocked.
+
+## 2026-12-16 — verdict: CONDITIONAL PASS (条件付き合格, independent QA sub-agent + qa_check)
+| Check | Result |
+|---|---|
+| qa_check.py (320/360/390/1280), 192 pages | before: exit 0 but axe landmark-complementary-is-top-level 88 pages; after: exit 0, 0 errors, 0 warnings, axe 0 rules |
+| Header before/after, no text spacing (sub-agent: 22 pages × 5 widths + 5px sweep 320–420 on 6 language index pages) | identical except es at 360–370px |
+| Text spacing (1.4.12) at 390/768/1280, 22 pages | brand, menu links, language button fully on screen; no overlap; no sideways scroll (before: es button at 377–434px) |
+| Keyboard | first 9 Tab stops unchanged (en, es, th, en article; 390/1280); Enter opens language menu, all 6 links visible |
+| axe on 3 en articles | landmark rule gone; author box role=note; no aria-allowed-role |
+Problem: P2 cosmetic — es at 360–374px without text spacing: "Sobre nosotros" wraps to two lines, header 62→67px, link hover box touches header edge.
+Repro: es/index.html at 360px. Cause: before, the ES button already stuck 13px into the side margin (didn't really fit). Accepted (same as the existing <360 layout).
+Still open: with text spacing at 360px, zh (48 pages) language button 1px off-screen and es (12) 10px off; 320px with text spacing overflows on all pages (combined case, not required by 1.4.12 alone).
+Limits: headless Chromium, fallback fonts.

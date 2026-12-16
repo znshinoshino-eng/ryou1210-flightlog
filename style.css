@@ -802,6 +802,11 @@ article.post table.more-right:focus-visible { -webkit-mask-image: none; mask-ima
   article.post tr:first-child { break-after: avoid; }
 }
 
+/* ---------- 2026-12-16: header still fits with larger text spacing (WCAG 1.4.12) ---------- */
+/* with user text-spacing settings, Spanish "Sobre nosotros" pushed the language button 44px off a 390px screen;
+   menu links may wrap onto two lines at any width, but only when they would not fit (one-line layout unchanged) */
+nav.site-nav > a { white-space: normal; word-break: keep-all; text-align: center; }
+
 /* ---------- Author box (scripts/author_box.py) ---------- */
 .author-box { margin-top: 40px; padding: 14px 18px; border: 1px solid var(--rule); border-left: 4px solid var(--yellow); border-radius: var(--radius); font-size: 15px; }
 .author-box p { margin: 0 0 6px; }

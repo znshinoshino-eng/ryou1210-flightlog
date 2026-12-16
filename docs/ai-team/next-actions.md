@@ -26,3 +26,7 @@
 16. Done 12-12: printed table header rows black text + rule; rows not split; header kept with first row. Still open (low value): top-page yellow jump buttons/"All" chip print yellow on white (low value: top page is rarely printed).
 17. P2 (print, minor): since 12-12, de contactless and fr rail-passes print one extra page holding only the footer; could shrink/hide footer nav in print if it matters.
    Mid-table group-header rows (th colspan, contactless guide ×3 languages) are not kept with the next row (not seen happening).
+18. Owner's call (scripts/): scripts/author_box.py writes `<aside class="author-box">`; changing it to `<div>` (or `<section>`) is the clean fix for axe
+   landmark-complementary-is-top-level. Since 12-16 site.js adds role="note" as a stopgap. Translated author boxes, if added later, are covered by the same selector.
+19. P2 Text spacing (WCAG 1.4.12) at 360px: zh language button 1px off-screen (48 pages), es 10px (12 pages); en Kyoto guide 1px wider at 390. Fixed for ≥390 on 12-16.
+   Possible next step: slightly smaller header gap/padding only when needed — measure first.

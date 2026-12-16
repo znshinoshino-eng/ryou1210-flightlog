@@ -68,3 +68,7 @@ Small, safe design improvements to Flightlog Japan (style.css / site.js / shared
 
 ## 2026-12-12
 - Printing a guide or saving it as a PDF: table header rows now print in black with a firm line (they were pale grey), and a table's header row is no longer left alone at the bottom of a page. Nothing changes on screen.
+
+## 2026-12-16
+- People who enlarge letter and line spacing in their browser (WCAG text spacing) can now always reach the language button on phones; Spanish "Sobre nosotros" wraps onto two lines when it doesn't fit.
+- Screen readers: the "About the author" box in English guides is announced as a note inside the guide, not as a separate page area.

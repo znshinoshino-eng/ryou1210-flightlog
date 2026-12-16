@@ -101,3 +101,11 @@
 - Commands: qa_check.py (baseline, exit 0); Playwright page.pdf before/after on japan-rail-passes-worth-it, kansai-passes-compared, index
   → th computed rgb(255,255,255)/rgb(27,29,32) → rgb(0,0,0)/transparent; page counts 6/8/25 unchanged; sorted words identical;
   rail-passes table header moved from bottom of p.2 to p.3 with its rows.
+
+## 2026-12-16
+- site.js (menu-names block): `aside.author-box:not([role])` gets `role="note"` (2 lines incl. comment). `node --check site.js` → OK.
+- style.css: new block before the author-box rules: `nav.site-nav > a { white-space: normal; word-break: keep-all; text-align: center; }` at all widths.
+- Commands: scratch textspacing.py (1.4.12 override, 192 pages × 390/1280) before; hdr.py header geometry for all 192 pages × 320/340/360/390/480/720/1280,
+  old (git worktree of origin/main) vs new, normal spacing and with text spacing.
+- Result: normal spacing — 12 of 1344 page/width combinations differ (es at 360: link wraps, header 62→67px); all others identical.
+  Text spacing after: page overflow at 390 15→3 (2 zh article-text, 1 en Kyoto +1px); language button on screen at ≥390 on all pages.

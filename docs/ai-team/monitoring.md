@@ -34,3 +34,5 @@ the "↑ Contents" button not covering content; forced colours (since 12-02): se
 scrolling tables (63 at 390px on 11-25) carry the right-edge fade until scrolled to the end, and never at 1280px.
 Overflow is checked at 360px too since 11-11 and at 320px (WCAG reflow) since 11-28 (counts before that are 390/1280 only). 3-column tables at 390px should all fit (0 overflowing since 11-08).
 Not monitored continuously — checks only run on the Wed/Sat schedule.
+| 2026-12-16 before | 192 | 0 (360px: 0; 320px: 0) | 0 | 0 | landmark-complementary-is-top-level 88 (new: author box, owner commit 12-13) |
+| 2026-12-16 after | 192 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |

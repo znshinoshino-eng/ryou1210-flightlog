@@ -152,3 +152,13 @@ the new where-to-stay-nagoya-first-trip at 390/1280: no layout problem. Baseline
 **Source**: measured browser behaviour; CSS Fragmentation (break-inside / break-after) and MDN @media print — known references, not fetched
   this run (checked 2026-12-12 from prior knowledge).
 **Limits**: headless Chromium A4 only; no Safari/Firefox/Letter; photos blocked so real page breaks differ.
+
+## 2026-12-16
+**Looked at (own site, local headless Chromium, photos blocked)**: top page and coin-lockers-luggage-storage-japan (qa_check shots, 390/1280), es ekiben guide at 360/390/1280: no layout problem in normal mode.
+- Baseline qa_check: 192 pages, 0 errors, but axe shows a NEW rule: landmark-complementary-is-top-level on 88 pages = every English article. Cause: the
+  "About the author" `<aside class="author-box">` added by the owner's commit ab13327 (2026-12-13, scripts/author_box.py, rewritten on every run) sits inside the article.
+- New angle: WCAG 2.1 SC 1.4.12 Text Spacing. Injected the standard override (line-height 1.5, letter-spacing .12em, word-spacing .16em, paragraph spacing 2em)
+  on all 192 pages at 390/1280: no clipped text (no overflow:hidden boxes cut), but 15 pages scroll sideways at 390px: 12 Spanish pages (language button pushed
+  to 434px, i.e. off-screen = menu unreachable), 2 zh guides (known unbreakable yen list in article text, next-actions #1), 1 en Kyoto guide (+1px).
+**Source**: WCAG 2.1 SC 1.4.12 Text Spacing (the four override values are the SC's own numbers) and axe-core rule docs — known references, not fetched this run (checked 2026-12-16 from prior knowledge).
+**Limits**: headless Chromium; fonts are fallbacks (Google Fonts blocked), so real widths differ by a few px.

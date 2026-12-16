@@ -58,6 +58,8 @@
     if (main && !main.hasAttribute("aria-label")) main.setAttribute("aria-label", MAIN);
     var jump = document.querySelector("nav.hero-links");
     if (jump) jump.setAttribute("aria-label", JUMP);
+    // the "About the author" box sits inside the guide: a note, not a separate page-level landmark (axe landmark-complementary-is-top-level)
+    Array.prototype.forEach.call(document.querySelectorAll("aside.author-box:not([role])"), function (b) { b.setAttribute("role", "note"); });
   })();
 
   // Keyboard users: a "Skip to content" link (first Tab stop, shown only when focused) jumps past the two menus
