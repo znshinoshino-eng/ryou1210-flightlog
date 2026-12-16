@@ -52,3 +52,4 @@
 - 2026-12-13 | where-to-stay-hiroshima-first-trip | Hiroshima: Station or Hondori? | -
 - 2026-12-14 | narita-haneda-airport-hotels | Landing after the last train? | -
 - 2026-12-15 | taxis-in-japan | Stop doing this in Japanese taxis | -
+- 2026-12-16 | tokyo-subway-ticket-24-48-72-hour | Is the Tokyo Subway pass worth it? | -
