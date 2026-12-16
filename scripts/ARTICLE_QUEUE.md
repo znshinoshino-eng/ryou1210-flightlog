@@ -90,7 +90,7 @@ Winter-first order (Zao ski first), then the where-to-stay pattern. No registere
 - [x] Ise-Shima by Kintetsu from Osaka or Nagoya: Ise Jingu, the Kintetsu Rail Pass and day-trip timing | sightseeing | japan -> ise-shima-by-kintetsu-from-osaka-nagoya
 - [x] Shikoku by train from Okayama: Takamatsu and Matsuyama, the Seto-Ohashi line and which rail pass fits | sightseeing | japan -> shikoku-by-train-from-okayama
 - [x] Amanohashidate by train from Kyoto or Osaka: Hashidate limited express, the bay and the chairlift, day-trip timing | sightseeing | kansai -> amanohashidate-by-train-from-kyoto-osaka
-- [ ] Tokyo Subway Ticket 24, 48 or 72 hours: which one pays off, where to buy it and where it doesn't work | getting-around | tokyo -> tokyo-subway-ticket-24-48-72-hour
+- [x] Tokyo Subway Ticket 24, 48 or 72 hours: which one pays off, where to buy it and where it doesn't work | getting-around | tokyo -> tokyo-subway-ticket-24-48-72-hour
 - [ ] Yokohama day trip from Tokyo by train: Minatomirai, Chinatown and the bay, which line and pass to use | sightseeing | tokyo -> yokohama-day-trip-from-tokyo
 - [ ] Uji day trip from Kyoto by train: Byodo-in, matcha and the river walk, JR vs Keihan | sightseeing | kansai -> uji-day-trip-from-kyoto
 - [ ] Aso and Kumamoto by train from Fukuoka: the Aso Boy, Kumamoto Castle and day-trip timing | sightseeing | japan -> aso-kumamoto-by-train-from-fukuoka
