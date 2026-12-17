@@ -53,3 +53,4 @@
 - 2026-12-14 | narita-haneda-airport-hotels | Landing after the last train? | -
 - 2026-12-15 | taxis-in-japan | Stop doing this in Japanese taxis | -
 - 2026-12-16 | tokyo-subway-ticket-24-48-72-hour | Is the Tokyo Subway pass worth it? | -
+- 2026-12-17 | finding-your-platform-japan-stations | Lost in a huge Japanese station? | -
