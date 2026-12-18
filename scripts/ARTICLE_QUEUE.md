@@ -93,7 +93,7 @@ Winter-first order (Zao ski first), then the where-to-stay pattern. No registere
 - [x] Tokyo Subway Ticket 24, 48 or 72 hours: which one pays off, where to buy it and where it doesn't work | getting-around | tokyo -> tokyo-subway-ticket-24-48-72-hour
 - [x] Yokohama day trip from Tokyo by train: Minatomirai, Chinatown and the bay, which line and pass to use | sightseeing | tokyo -> yokohama-day-trip-from-tokyo
 - [x] Uji day trip from Kyoto by train: Byodo-in, matcha and the river walk, JR vs Keihan | sightseeing | kansai -> uji-day-trip-from-kyoto
-- [ ] Aso and Kumamoto by train from Fukuoka: the Aso Boy, Kumamoto Castle and day-trip timing | sightseeing | japan -> aso-kumamoto-by-train-from-fukuoka
+- [x] Aso and Kumamoto by train from Fukuoka: the Aso Boy, Kumamoto Castle and day-trip timing | sightseeing | japan -> aso-kumamoto-by-train-from-fukuoka
 
 ## New batch (added 2026-12-10; queue runs out after Aso/Kumamoto, around 2026-12-22)
 Winter-first order (Ginzan/Yamadera and Otaru first), then purchase-decision topics (sleeper train, Green Car, GranClass, Fuji-side seats, limited express tickets). Checked against the published articles on 2026-12-10: no overlap (the Hokkaido winter article already covers New Chitose–Sapporo and Snow Festival access, so those are not repeated; Kinosaki gets a dedicated deep-dive beyond its mention in the Kansai onsen roundup). No registered Klook product fits any of these 13 — publish with 0 links.
