@@ -109,3 +109,8 @@
   old (git worktree of origin/main) vs new, normal spacing and with text spacing.
 - Result: normal spacing — 12 of 1344 page/width combinations differ (es at 360: link wraps, header 62→67px); all others identical.
   Text spacing after: page overflow at 390 15→3 (2 zh article-text, 1 en Kyoto +1px); language button on screen at ≥390 on all pages.
+
+## 2026-12-19
+- style.css: new block before "Author box": `a[href], button, summary, [tabindex="0"] { scroll-margin-top: 128px; scroll-margin-bottom: 80px; }` (+4 lines). No HTML/JS change.
+- Commands: qa_check.py before/after (both exit 0); Playwright focus loops (scratch focus.js / fwd.js), injected-CSS trial first, then real file.
+- Result: Shift+Tab hidden/partly-hidden stops → only the off-screen skip link (by design) and 1 tall featured card @1280; Tab forward 0 under header / Contents button.

@@ -72,3 +72,6 @@ Small, safe design improvements to Flightlog Japan (style.css / site.js / shared
 ## 2026-12-16
 - People who enlarge letter and line spacing in their browser (WCAG text spacing) can now always reach the language button on phones; Spanish "Sobre nosotros" wraps onto two lines when it doesn't fit.
 - Screen readers: the "About the author" box in English guides is announced as a note inside the guide, not as a separate page area.
+
+## 2026-12-19
+- Keyboard users: when Tab or Shift+Tab moves to a link, the page now scrolls so the link is not hidden under the black header bar or the "↑ Contents" button. Nothing changes for mouse and touch users.

@@ -118,3 +118,12 @@ Baseline QA: 192 pages, 0 errors, 0 overflow; axe NEW rule landmark-complementar
 |---|---|---|---|---|---|---|
 | 1 | P2 | New axe rule on 88 English articles: the "About the author" `<aside>` is a page-level landmark nested inside the guide (screen readers list an extra "complementary" landmark). The HTML is rewritten by scripts/author_box.py (outside AI-team scope) | site.js sets `role="note"` on `aside.author-box` without a role (note is an allowed role for aside) | site.js | axe 0 rules on all pages, no aria-allowed-role; node --check OK | none visible. Proper fix = owner changes `<aside>` to `<div>` in scripts/author_box.py (then the JS line does nothing). Revert commit |
 | 2 | P2 | With WCAG 1.4.12 text spacing, Spanish "Sobre nosotros" pushes the language button off a 390px screen (12 pages, page 434px wide) | menu links may wrap at any width (`nav.site-nav > a { white-space: normal; word-break: keep-all }`, was ≤359px only) — they only wrap when they don't fit | style.css | text spacing @390/768/1280: language button on screen on all pages; normal spacing: header identical except where it didn't fit before; QA 0 errors, axe 0 | es at 360–374px: "Sobre nosotros" now on two lines, header 62→67px (as at <360). Revert commit |
+
+## 2026-12-19
+Baseline QA: 199 pages, 0 errors, 0 overflow at 320/360/390/1280, axe 0 rules (no regressions).
+
+| # | Pri | Problem (fact) | Plan | Files | Acceptance | Risk / rollback |
+|---|---|---|---|---|---|---|
+| 1 | P2 | Keyboard users: links focused with Tab/Shift+Tab are scrolled under the sticky header (fully hidden on articles, partly on 47–61 top-page stops) or under the floating "↑ Contents" button (WCAG 2.2 SC 2.4.11) | `a[href], button, summary, [tabindex="0"] { scroll-margin-top: 128px; scroll-margin-bottom: 80px }` (same 128px already used for headings) | style.css | focus loops: 0 fully hidden, partly hidden ≈0; screenshots unchanged; anchor/hash jumps land at the same place; mouse clicks don't scroll; QA 0 errors, axe 0 | only changes where the browser scrolls when focus moves by keyboard. Revert commit |
+
+Only one change: no other fact-based problem found this run.

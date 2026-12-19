@@ -36,3 +36,5 @@ Overflow is checked at 360px too since 11-11 and at 320px (WCAG reflow) since 11
 Not monitored continuously — checks only run on the Wed/Sat schedule.
 | 2026-12-16 before | 192 | 0 (360px: 0; 320px: 0) | 0 | 0 | landmark-complementary-is-top-level 88 (new: author box, owner commit 12-13) |
 | 2026-12-16 after | 192 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
+| 2026-12-19 before | 199 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
+| 2026-12-19 after | 199 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |

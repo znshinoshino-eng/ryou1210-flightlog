@@ -151,3 +151,16 @@ Problem: P2 cosmetic — es at 360–374px without text spacing: "Sobre nosotros
 Repro: es/index.html at 360px. Cause: before, the ES button already stuck 13px into the side margin (didn't really fit). Accepted (same as the existing <360 layout).
 Still open: with text spacing at 360px, zh (48 pages) language button 1px off-screen and es (12) 10px off; 320px with text spacing overflows on all pages (combined case, not required by 1.4.12 alone).
 Limits: headless Chromium, fallback fonts.
+
+## 2026-12-19 — verdict: PASS (合格, independent QA sub-agent + qa_check)
+| Check | Result |
+|---|---|
+| qa_check.py (320/360/390/1280), 199 pages | before and after: exit 0, 0 errors, 0 warnings, axe 0 rules |
+| Full-page screenshots before/after, 6 pages × 390/1280 (sub-agent) | 22/24 byte-identical; 2 (zh, fr @1280) also differ between two loads of the same CSS = normal variation |
+| Anchor jumps ("In this guide", top-page buttons, toc-jump, #hash load) | heading top 128px before and after, 36/36 clicks identical |
+| Shift+Tab, focused items under header or Contents button (sum of 12 runs) | 215 → 3 |
+| Tab forward, same count | 4 → 0 |
+| Mouse click on a link partly under header; focus in scrolling table | no scroll, unchanged; ArrowRight table scroll still works |
+Problem: P2 limitation — featured .post-card on index/es/zh @1280×800 is 530–699px tall, taller than the space left (800−128−80), so its top stays 7–40px under the header on Shift+Tab.
+Repro: es/index.html @1280×800, Shift+Tab up to the "Acceso y transporte" card. Accepted (card text still visible; was worse before).
+Limits: headless Chromium only.

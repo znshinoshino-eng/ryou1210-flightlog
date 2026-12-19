@@ -30,3 +30,5 @@
    landmark-complementary-is-top-level. Since 12-16 site.js adds role="note" as a stopgap. Translated author boxes, if added later, are covered by the same selector.
 19. P2 Text spacing (WCAG 1.4.12) at 360px: zh language button 1px off-screen (48 pages), es 10px (12 pages); en Kyoto guide 1px wider at 390. Fixed for ≥390 on 12-16.
    Possible next step: slightly smaller header gap/padding only when needed — measure first.
+20. Done 12-19: keyboard focus no longer scrolls under the sticky header / "↑ Contents" button (scroll-margin on focusable elements). P2 open: tall featured
+   top-page card @1280×800 still 7–40px under the header on Shift+Tab; could lower `.post-card` scroll-margin if it matters. Watch: anchor jumps still land at 128px.

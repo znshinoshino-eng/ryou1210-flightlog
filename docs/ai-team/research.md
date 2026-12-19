@@ -162,3 +162,13 @@ the new where-to-stay-nagoya-first-trip at 390/1280: no layout problem. Baseline
   to 434px, i.e. off-screen = menu unreachable), 2 zh guides (known unbreakable yen list in article text, next-actions #1), 1 en Kyoto guide (+1px).
 **Source**: WCAG 2.1 SC 1.4.12 Text Spacing (the four override values are the SC's own numbers) and axe-core rule docs — known references, not fetched this run (checked 2026-12-16 from prior knowledge).
 **Limits**: headless Chromium; fonts are fallbacks (Google Fonts blocked), so real widths differ by a few px.
+
+## 2026-12-19
+**Looked at (own site, local headless Chromium, photos blocked)**: top page and big-suitcase-shinkansen-160cm-rule (qa_check shots, 390/1280): no new layout problem. Baseline qa_check: 199 pages, 0 errors, axe 0.
+- New angle: WCAG 2.2 SC 2.4.11 Focus Not Obscured (Minimum, AA) with the sticky header (~106–108px EN incl. section bar, 62–67px other languages).
+  Shift+Tab from page end: focused links scrolled into view end up under the header — fully hidden: coin-lockers 1 @390 / 3 @1280, rail-passes 2 / 2;
+  partly hidden: index 47 @390 / 61 @1280. Tab forward: 13 top-page cards partly under the header @1280, and 1–2 links under the floating "↑ Contents" button @390 on articles.
+  The existing `scroll-margin-top: 128px` only covers headings/sections (anchor jumps), not focusable elements.
+**Source**: measured with Playwright keyboard loops. W3C Understanding SC 2.4.11 fetch failed (permission not answered); SC text and the CSS scroll-margin/scroll-padding technique
+  cited from prior knowledge (checked 2026-12-19).
+**Limits**: headless Chromium only (Safari/Firefox focus-scroll alignment may differ); fallback fonts.

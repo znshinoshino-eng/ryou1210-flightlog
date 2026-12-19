@@ -807,6 +807,10 @@ article.post table.more-right:focus-visible { -webkit-mask-image: none; mask-ima
    menu links may wrap onto two lines at any width, but only when they would not fit (one-line layout unchanged) */
 nav.site-nav > a { white-space: normal; word-break: keep-all; text-align: center; }
 
+/* ---------- 2026-12-19: keyboard focus is not hidden under the sticky header (WCAG 2.2 SC 2.4.11) ---------- */
+/* when Tab / Shift+Tab scrolls to a link, keep it clear of the sticky header (up to ~108px) and the floating "Contents" button */
+a[href], button, summary, [tabindex="0"] { scroll-margin-top: 128px; scroll-margin-bottom: 80px; }
+
 /* ---------- Author box (scripts/author_box.py) ---------- */
 .author-box { margin-top: 40px; padding: 14px 18px; border: 1px solid var(--rule); border-left: 4px solid var(--yellow); border-radius: var(--radius); font-size: 15px; }
 .author-box p { margin: 0 0 6px; }
