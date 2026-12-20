@@ -99,7 +99,7 @@ Winter-first order (Zao ski first), then the where-to-stay pattern. No registere
 Winter-first order (Ginzan/Yamadera and Otaru first), then purchase-decision topics (sleeper train, Green Car, GranClass, Fuji-side seats, limited express tickets). Checked against the published articles on 2026-12-10: no overlap (the Hokkaido winter article already covers New Chitose–Sapporo and Snow Festival access, so those are not repeated; Kinosaki gets a dedicated deep-dive beyond its mention in the Kansai onsen roundup). No registered Klook product fits any of these 13 — publish with 0 links.
 - [x] Ginzan Onsen and Yamadera by train from Sendai: winter day-trip timing, buses and tickets | sightseeing | japan -> ginzan-onsen-yamadera-from-sendai
 - [x] Otaru day trip from Sapporo by train: the canal, music boxes and winter timing | sightseeing | japan -> otaru-day-trip-from-sapporo
-- [ ] Osaka Station and Umeda guide: JR vs Hankyu and Hanshin vs subway, exits, lockers and the airport bus | getting-around | kansai -> osaka-station-umeda-guide
+- [x] Osaka Station and Umeda guide: JR vs Hankyu and Hanshin vs subway, exits, lockers and the airport bus | getting-around | kansai -> osaka-station-umeda-guide
 - [ ] Sunrise Seto and Sunrise Izumo: Japan's sleeper trains, how to book a berth and what it costs | getting-around | japan -> sunrise-seto-izumo-sleeper-train
 - [ ] Shinkansen Green Car vs ordinary seat: when the upgrade pays and when it doesn't | getting-around | japan -> shinkansen-green-car-vs-ordinary
 - [ ] GranClass on Tohoku and Hokuriku shinkansen: what you get and whether it's worth it | getting-around | japan -> granclass-tohoku-hokuriku-shinkansen
