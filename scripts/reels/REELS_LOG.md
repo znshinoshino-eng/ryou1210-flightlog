@@ -56,3 +56,4 @@
 - 2026-12-17 | finding-your-platform-japan-stations | Lost in a huge Japanese station? | -
 - 2026-12-18 | aso-kumamoto-by-train-from-fukuoka | Aso and Kumamoto in one day? | -
 - 2026-12-19 | ginzan-onsen-yamadera-from-sendai | Ginzan Onsen? Book this first | -
+- 2026-12-20 | otaru-day-trip-from-sapporo | Otaru from Sapporo for ¥800? | -
