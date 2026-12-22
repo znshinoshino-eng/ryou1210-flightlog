@@ -100,7 +100,7 @@ Winter-first order (Ginzan/Yamadera and Otaru first), then purchase-decision top
 - [x] Ginzan Onsen and Yamadera by train from Sendai: winter day-trip timing, buses and tickets | sightseeing | japan -> ginzan-onsen-yamadera-from-sendai
 - [x] Otaru day trip from Sapporo by train: the canal, music boxes and winter timing | sightseeing | japan -> otaru-day-trip-from-sapporo
 - [x] Osaka Station and Umeda guide: JR vs Hankyu and Hanshin vs subway, exits, lockers and the airport bus | getting-around | kansai -> osaka-station-umeda-guide
-- [ ] Sunrise Seto and Sunrise Izumo: Japan's sleeper trains, how to book a berth and what it costs | getting-around | japan -> sunrise-seto-izumo-sleeper-train
+- [x] Sunrise Seto and Sunrise Izumo: Japan's sleeper trains, how to book a berth and what it costs | getting-around | japan -> sunrise-seto-izumo-sleeper-train
 - [ ] Shinkansen Green Car vs ordinary seat: when the upgrade pays and when it doesn't | getting-around | japan -> shinkansen-green-car-vs-ordinary
 - [ ] GranClass on Tohoku and Hokuriku shinkansen: what you get and whether it's worth it | getting-around | japan -> granclass-tohoku-hokuriku-shinkansen
 - [ ] Mt Fuji-side shinkansen seats: which seat and direction, and how to reserve one | getting-around | japan -> mt-fuji-side-shinkansen-seats
