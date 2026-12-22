@@ -58,3 +58,4 @@
 - 2026-12-19 | ginzan-onsen-yamadera-from-sendai | Ginzan Onsen? Book this first | -
 - 2026-12-20 | otaru-day-trip-from-sapporo | Otaru from Sapporo for ¥800? | -
 - 2026-12-21 | osaka-station-umeda-guide | Umeda is not ONE station | -
+- 2026-12-22 | sunrise-seto-izumo-sleeper-train | Japan's sleeper train, explained | -
