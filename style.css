@@ -815,3 +815,10 @@ a[href], button, summary, [tabindex="0"] { scroll-margin-top: 128px; scroll-marg
 .author-box { margin-top: 40px; padding: 14px 18px; border: 1px solid var(--rule); border-left: 4px solid var(--yellow); border-radius: var(--radius); font-size: 15px; }
 .author-box p { margin: 0 0 6px; }
 .author-box p:last-child { margin-bottom: 0; }
+
+/* ---------- 2026-12-23: header safety net on phones ---------- */
+/* the standard header has two links; if a page ever carries extra header links (Privacy, Contact),
+   hide them on phones so the language button stays on screen. They are always in the footer. */
+@media (max-width: 480px) {
+  nav.site-nav > a:nth-of-type(n+3) { display: none; }
+}

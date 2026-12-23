@@ -114,3 +114,8 @@
 - style.css: new block before "Author box": `a[href], button, summary, [tabindex="0"] { scroll-margin-top: 128px; scroll-margin-bottom: 80px; }` (+4 lines). No HTML/JS change.
 - Commands: qa_check.py before/after (both exit 0); Playwright focus loops (scratch focus.js / fwd.js), injected-CSS trial first, then real file.
 - Result: Shift+Tab hidden/partly-hidden stops → only the off-screen skip link (by design) and 1 tall featured card @1280; Tab forward 0 under header / Contents button.
+
+## 2026-12-23
+- articles/sunrise-seto-izumo-sleeper-train.html: removed "Privacy & Disclosure" and "Contact" from the header nav (2 lines) so it matches the standard header; footer unchanged.
+- style.css: appended `@media (max-width:480px){ nav.site-nav > a:nth-of-type(n+3){display:none} }` with comment.
+- Commands: Playwright overflow probe (scratch ov.js) on the old HTML + new CSS → header no longer overflows (scrollWidth 320/360 = viewport); screenshots 390/1280. site.js not changed (no node --check needed).

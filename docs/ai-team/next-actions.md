@@ -32,3 +32,5 @@
    Possible next step: slightly smaller header gap/padding only when needed — measure first.
 20. Done 12-19: keyboard focus no longer scrolls under the sticky header / "↑ Contents" button (scroll-margin on focusable elements). P2 open: tall featured
    top-page card @1280×800 still 7–40px under the header on Shift+Tab; could lower `.post-card` scroll-margin if it matters. Watch: anchor jumps still land at 128px.
+21. Done 12-23: sunrise-seto-izumo-sleeper-train had a 4-link header (language button off-screen on phones); fixed + style.css hides header links after the 2nd at ≤480px.
+   Owner's call (scripts/ or article generator): new articles should use the standard 2-link header (Articles, About); Privacy/Contact belong in the footer. Watch new articles for non-standard headers (desktop would still show 4 links).

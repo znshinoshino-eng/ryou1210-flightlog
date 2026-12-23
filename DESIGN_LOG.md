@@ -75,3 +75,6 @@ Small, safe design improvements to Flightlog Japan (style.css / site.js / shared
 
 ## 2026-12-19
 - Keyboard users: when Tab or Shift+Tab moves to a link, the page now scrolls so the link is not hidden under the black header bar or the "↑ Contents" button. Nothing changes for mouse and touch users.
+
+## 2026-12-23
+- Phones: the Sunrise sleeper-train guide no longer scrolls sideways and its language button is visible again (its header had two extra links). If a future page has extra header links, phones now hide them; they stay in the footer.

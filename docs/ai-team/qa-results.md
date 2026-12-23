@@ -164,3 +164,10 @@ Limits: headless Chromium, fallback fonts.
 Problem: P2 limitation — featured .post-card on index/es/zh @1280×800 is 530–699px tall, taller than the space left (800−128−80), so its top stays 7–40px under the header on Shift+Tab.
 Repro: es/index.html @1280×800, Shift+Tab up to the "Acceso y transporte" card. Accepted (card text still visible; was worse before).
 Limits: headless Chromium only.
+
+## 2026-12-23
+- Before: qa_check 213 pages, 3 errors (sunrise-seto-izumo-sleeper-train overflow @320/360/390), axe color-contrast 1 (same page, language button). Severity P1 (language menu unreachable on phones). Reproduce: open the page at 390px wide.
+- Cause: 4-link header on that one page (others have 2).
+- After (independent QA sub-agent, Agent tool): qa_check 213 pages, 0 errors, 0 warnings, axe 0, exit 0. Playwright @390: EN button x 325–374 on screen, menu opens fully on screen, Tab order skip link → logo → About → EN; also on screen @320/360. es ekiben and zh sunrise pages: nothing extra hidden. Injected 4-link header: guard hides the extra links, page stays 390px. @1280: Articles, About, EN shown, no overflow.
+- Screenshots read by the lead: sunrise @390 after fix; old 4-link HTML @1280 still shows all 4 links (desktop unchanged).
+- **Verdict: PASS.**

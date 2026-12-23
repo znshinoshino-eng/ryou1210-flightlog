@@ -172,3 +172,11 @@ the new where-to-stay-nagoya-first-trip at 390/1280: no layout problem. Baseline
 **Source**: measured with Playwright keyboard loops. W3C Understanding SC 2.4.11 fetch failed (permission not answered); SC text and the CSS scroll-margin/scroll-padding technique
   cited from prior knowledge (checked 2026-12-19).
 **Limits**: headless Chromium only (Safari/Firefox focus-scroll alignment may differ); fallback fonts.
+
+## 2026-12-23
+**Looked at (own site, local headless Chromium, photos blocked)**: top page, big-suitcase-shinkansen-160cm-rule (qa_check shots), sunrise-seto-izumo-sleeper-train and the new shinkansen-green-car-vs-ordinary at 390/1280.
+- Baseline qa_check: 213 pages, **3 errors** (new regression): sunrise-seto-izumo-sleeper-train scrolls sideways at 320/360/390 (page 456–460px), plus axe color-contrast 1 on its language button (button rendered off-screen).
+- Cause: that article (owner's article commit 59a85b8, 2026-12-22) has a 4-link header (Articles, About, Privacy & Disclosure, Contact); the other 217 HTML pages have the standard 2 links. Screenshot @390: "Contact" cut off, language button not visible = language menu unreachable on phones. Privacy/Contact are already in the page footer.
+- shinkansen-green-car-vs-ordinary @390: no layout problem.
+**Source**: measured only (own site); no external page fetched this run (checked 2026-12-23).
+**Limits**: headless Chromium; fallback fonts (Google Fonts blocked).

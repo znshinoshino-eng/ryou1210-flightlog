@@ -127,3 +127,14 @@ Baseline QA: 199 pages, 0 errors, 0 overflow at 320/360/390/1280, axe 0 rules (n
 | 1 | P2 | Keyboard users: links focused with Tab/Shift+Tab are scrolled under the sticky header (fully hidden on articles, partly on 47–61 top-page stops) or under the floating "↑ Contents" button (WCAG 2.2 SC 2.4.11) | `a[href], button, summary, [tabindex="0"] { scroll-margin-top: 128px; scroll-margin-bottom: 80px }` (same 128px already used for headings) | style.css | focus loops: 0 fully hidden, partly hidden ≈0; screenshots unchanged; anchor/hash jumps land at the same place; mouse clicks don't scroll; QA 0 errors, axe 0 | only changes where the browser scrolls when focus moves by keyboard. Revert commit |
 
 Only one change: no other fact-based problem found this run.
+
+## 2026-12-23
+### P1-a: restore the standard header on sunrise-seto-izumo-sleeper-train (shared-header HTML fix)
+- Fact: 4 header links → page 456–460px wide at 320–390px, language button off-screen; qa_check 3 errors + axe color-contrast 1.
+- Files: articles/sunrise-seto-izumo-sleeper-train.html (header `<nav class="site-nav">` only; article text, links, credits unchanged).
+- Effect: header matches all other pages; language menu reachable on phones. Risk: none (Privacy/Contact stay in footer).
+- Pass: qa_check 0 errors, axe 0; EN button on screen @320/360/390. Rollback: git revert.
+### P1-b: safety net in style.css — at ≤480px hide header links after the 2nd (`nav.site-nav > a:nth-of-type(n+3)`)
+- Fact: the same 4-link header could be produced again by a future article; nothing currently stops the overflow.
+- Effect: phones never lose the language button to extra header links; desktop unchanged; 2-link pages unaffected.
+- Risk: those links hidden from the phone header only (still in footer). Pass: injected 4-link header stays 390px wide. Rollback: git revert.
