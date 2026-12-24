@@ -103,7 +103,7 @@ Winter-first order (Ginzan/Yamadera and Otaru first), then purchase-decision top
 - [x] Sunrise Seto and Sunrise Izumo: Japan's sleeper trains, how to book a berth and what it costs | getting-around | japan -> sunrise-seto-izumo-sleeper-train
 - [x] Shinkansen Green Car vs ordinary seat: when the upgrade pays and when it doesn't | getting-around | japan -> shinkansen-green-car-vs-ordinary
 - [x] GranClass on Tohoku and Hokuriku shinkansen: what you get and whether it's worth it | getting-around | japan -> granclass-tohoku-hokuriku-shinkansen
-- [ ] Mt Fuji-side shinkansen seats: which seat and direction, and how to reserve one | getting-around | japan -> mt-fuji-side-shinkansen-seats
+- [x] Mt Fuji-side shinkansen seats: which seat and direction, and how to reserve one | getting-around | japan -> mt-fuji-side-shinkansen-seats
 - [ ] Limited express tickets in Japan: Eki-net and e5489 ticketless vs station machines | getting-around | japan -> limited-express-tickets-japan
 - [ ] Chubu Centrair to Nagoya: Meitetsu μ-SKY vs regular trains, tickets and timing | getting-around | japan -> centrair-to-nagoya-meitetsu
 - [ ] Kinosaki Onsen by train from Kyoto or Osaka: the limited express, the onsen day pass and one-night timing | sightseeing | kansai -> kinosaki-onsen-by-train
