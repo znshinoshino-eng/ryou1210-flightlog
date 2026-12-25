@@ -61,3 +61,4 @@
 - 2026-12-22 | sunrise-seto-izumo-sleeper-train | Japan's sleeper train, explained | -
 - 2026-12-23 | granclass-tohoku-hokuriku-shinkansen | The seat above Japan's Green Car | -
 - 2026-12-24 | shinkansen-green-car-vs-ordinary | Shinkansen Green Car: worth it? | -
+- 2026-12-25 | limited-express-tickets-japan | Your Suica isn't enough here | -
