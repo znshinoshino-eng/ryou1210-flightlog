@@ -119,3 +119,7 @@
 - articles/sunrise-seto-izumo-sleeper-train.html: removed "Privacy & Disclosure" and "Contact" from the header nav (2 lines) so it matches the standard header; footer unchanged.
 - style.css: appended `@media (max-width:480px){ nav.site-nav > a:nth-of-type(n+3){display:none} }` with comment.
 - Commands: Playwright overflow probe (scratch ov.js) on the old HTML + new CSS → header no longer overflows (scrollWidth 320/360 = viewport); screenshots 390/1280. site.js not changed (no node --check needed).
+
+## 2026-12-26
+- site.js (language switcher IIFE): added `keydown` (Escape/Esc → close, `sum.focus()`) and `focusout` (relatedTarget outside box → close) listeners on `details.lang-switch`. 8 lines incl. comment. No CSS/HTML change.
+- Commands: `node --check site.js` → OK; Playwright script (lang.js, scratch): before Esc → open:true, after 8 Tabs open:true; after Esc → open:false focus on summary, after 8 Tabs open:false.

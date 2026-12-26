@@ -171,3 +171,12 @@ Limits: headless Chromium only.
 - After (independent QA sub-agent, Agent tool): qa_check 213 pages, 0 errors, 0 warnings, axe 0, exit 0. Playwright @390: EN button x 325–374 on screen, menu opens fully on screen, Tab order skip link → logo → About → EN; also on screen @320/360. es ekiben and zh sunrise pages: nothing extra hidden. Injected 4-link header: guard hides the extra links, page stays 390px. @1280: Articles, About, EN shown, no overflow.
 - Screenshots read by the lead: sunrise @390 after fix; old 4-link HTML @1280 still shows all 4 links (desktop unchanged).
 - **Verdict: PASS.**
+
+## 2026-12-26 — verdict: PASS (合格, independent QA sub-agent + qa_check)
+| Check | Result |
+|---|---|
+| qa_check.py (320/360/390/1280), 220 pages | before and after: exit 0, 0 errors, 0 warnings, axe 0 rules |
+| Sub-agent, 5 pages (index, zh, es, limited-express article, de jr-pass-calculator) × 390/1280 + touch @390, 225 checks | all pass: Enter/Space open; Escape closes, focus on button (also from a menu link, after mouse open); Tab through 6 links keeps open, Tab past last closes; Shift+Tab to button keeps open, out of button closes; Enter/click/tap on a link navigates; click/tap outside closes; Escape with menu closed does nothing; no page/console errors |
+| Screenshots read by lead | limited-express @390 before: menu left open over section bar/h1 during Tab; @1280 after: closed, focus ring visible on "Getting around" |
+Problems: none. Note: translated-page menu links are absolute live URLs (hreflang), so navigation was checked by href only.
+Limits: headless Chromium only (Safari behaviour reasoned from code: null relatedTarget is ignored).

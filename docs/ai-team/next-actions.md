@@ -34,3 +34,4 @@
    top-page card @1280×800 still 7–40px under the header on Shift+Tab; could lower `.post-card` scroll-margin if it matters. Watch: anchor jumps still land at 128px.
 21. Done 12-23: sunrise-seto-izumo-sleeper-train had a 4-link header (language button off-screen on phones); fixed + style.css hides header links after the 2nd at ≤480px.
    Owner's call (scripts/ or article generator): new articles should use the standard 2-link header (Articles, About); Privacy/Contact belong in the footer. Watch new articles for non-standard headers (desktop would still show 4 links).
+22. Done 12-26: language menu closes with Escape (focus back on the EN/ZH… button) and when Tab leaves it. Watch: menu still opens/navigates by mouse and touch; P2 idea (low value): arrow-key movement inside the menu is not offered (Tab works).

@@ -78,3 +78,6 @@ Small, safe design improvements to Flightlog Japan (style.css / site.js / shared
 
 ## 2026-12-23
 - Phones: the Sunrise sleeper-train guide no longer scrolls sideways and its language button is visible again (its header had two extra links). If a future page has extra header links, phones now hide them; they stay in the footer.
+
+## 2026-12-26
+- Keyboard users: the language menu (EN ▾) now closes with the Esc key, and closes by itself when you Tab past it, so it no longer stays open over the page. Mouse and touch work as before.

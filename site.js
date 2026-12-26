@@ -204,6 +204,14 @@
     });
     box.appendChild(menu);
     document.addEventListener("click", function (ev) { if (!box.contains(ev.target)) box.removeAttribute("open"); });
+    // Keyboard: Escape closes the open menu (focus back on the button); tabbing out of the menu closes it,
+    // so it never stays open over the link that has focus. Null relatedTarget (e.g. Safari link clicks) is left to the click handler.
+    box.addEventListener("keydown", function (ev) {
+      if ((ev.key === "Escape" || ev.key === "Esc") && box.open) { box.removeAttribute("open"); sum.focus(); ev.preventDefault(); }
+    });
+    box.addEventListener("focusout", function (ev) {
+      if (ev.relatedTarget && !box.contains(ev.relatedTarget)) box.removeAttribute("open");
+    });
     nav.appendChild(box);
   })();
 

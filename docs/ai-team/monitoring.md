@@ -40,3 +40,5 @@ Not monitored continuously — checks only run on the Wed/Sat schedule.
 | 2026-12-19 after | 199 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
 | 2026-12-23 before | 213 | 3 (sunrise article @320/360/390) | 0 | 0 | color-contrast 1 (off-screen language button, same page) |
 | 2026-12-23 after | 213 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
+| 2026-12-26 before | 220 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
+| 2026-12-26 after | 220 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |

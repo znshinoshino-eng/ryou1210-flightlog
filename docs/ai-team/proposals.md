@@ -138,3 +138,8 @@ Only one change: no other fact-based problem found this run.
 - Fact: the same 4-link header could be produced again by a future article; nothing currently stops the overflow.
 - Effect: phones never lose the language button to extra header links; desktop unchanged; 2-link pages unaffected.
 - Risk: those links hidden from the phone header only (still in footer). Pass: injected 4-link header stays 390px wide. Rollback: git revert.
+
+## 2026-12-26
+| # | Priority | Fact found | Plan | Files | Acceptance | Risk / rollback |
+|---|---|---|---|---|---|---|
+| 1 | P2 | Header language menu stays open on Escape and after Tab leaves it; the 275px menu then covers the next focused links (390 and 1280, all pages) | site.js: Escape on the switcher closes it and puts focus back on the button; `focusout` to an element outside the switcher closes it (null relatedTarget ignored → existing click-outside handler stays in charge, so Safari link clicks still work) | site.js | Escape closes + focus on button; Tab past last link closes; Shift+Tab inside keeps open; mouse/touch open, navigate, click-outside unchanged; qa_check 0 errors, axe 0; node --check OK | Low: keyboard-only change. Revert commit |

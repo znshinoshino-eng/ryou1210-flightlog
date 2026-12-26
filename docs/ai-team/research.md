@@ -180,3 +180,13 @@ the new where-to-stay-nagoya-first-trip at 390/1280: no layout problem. Baseline
 - shinkansen-green-car-vs-ordinary @390: no layout problem.
 **Source**: measured only (own site); no external page fetched this run (checked 2026-12-23).
 **Limits**: headless Chromium; fallback fonts (Google Fonts blocked).
+
+## 2026-12-26
+**Looked at (own site, local headless Chromium, photos blocked)**: top page, big-suitcase-shinkansen-160cm-rule (qa_check shots), new limited-express-tickets-japan and zh/index at 390/1280.
+Baseline qa_check: 220 pages, 0 errors, axe 0. New articles since 12-23 all have the standard 2-link header.
+- New angle: keyboard behaviour of the header language menu (`<details class="lang-switch">`, built by site.js). Measured with Playwright on 2 pages × 390/1280:
+  Escape did NOT close the open menu; after Tab moved focus past the menu (8 Tabs) it stayed open (150×275px, absolute) over the section bar and article top,
+  covering the links that receive focus next (screenshot limited-390: menu over "Sightseeing"/h1 while focus is on the section bar). Only a mouse click outside closed it.
+**Source**: WAI-ARIA Authoring Practices disclosure/menu-button patterns (Escape closes and returns focus) and WCAG 2.2 SC 2.4.11 Focus Not Obscured — known references,
+  not fetched this run (checked 2026-12-26 from prior knowledge).
+**Limits**: headless Chromium only; Safari does not focus links on click (relatedTarget null), so the fix ignores null relatedTarget.
