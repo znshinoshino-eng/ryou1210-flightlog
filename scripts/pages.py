@@ -11,7 +11,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 
 
 def all_pages():
-    pages = [root / "index.html", root / "about.html", root / "privacy.html", root / "contact.html"]
+    pages = [root / "index.html", root / "about.html", root / "privacy.html", root / "contact.html", root / "terms.html"]
     pages += sorted((root / "articles").glob("*.html"))
     if (root / "guides").is_dir():
         pages += sorted((root / "guides").glob("*.html"))
