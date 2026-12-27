@@ -71,7 +71,10 @@ def hero_alt(base, slug, cache):
         page = base / "articles" / slug
         alt = ""
         if page.exists():
-            m = re.search(r'<img[^>]*\balt="([^"]+)"[^>]*\bwidth="1200"', page.read_text(encoding="utf-8"))
+            text = page.read_text(encoding="utf-8")
+            m = re.search(r'<img[^>]*\balt="([^"]+)"[^>]*\bwidth="1200"', text)
+            if not m:  # older articles whose hero is 720px wide
+                m = re.search(r'<img[^>]*\balt="([^"]+)"', text)
             if m:
                 alt = html.unescape(m.group(1))
         cache[slug] = alt

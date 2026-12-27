@@ -107,6 +107,14 @@ Winter-first order (Ginzan/Yamadera and Otaru first), then purchase-decision top
 - [x] Limited express tickets in Japan: Eki-net and e5489 ticketless vs station machines | getting-around | japan -> limited-express-tickets-japan
 - [x] Chubu Centrair to Nagoya: Meitetsu μ-SKY vs regular trains, tickets and timing | getting-around | japan -> centrair-to-nagoya-meitetsu
 - [x] Kinosaki Onsen by train from Kyoto or Osaka: the limited express, the onsen day pass and one-night timing | sightseeing | kansai -> kinosaki-onsen-by-train
+## Revenue-first batch (added 2026-12-28; owner instruction: prioritise revenue over PV)
+Purchase-decision topics first, each with a registered Klook product in scripts/klook_products.md. Naoshima/Dazaifu move after these; cherry-blossom lines stay Jan-gated as written.
+- [ ] Universal Studios Japan Express Pass: which type to buy, when it sells out, and when the Studio Pass alone is enough | sightseeing | kansai (Klook: USJ Studio Pass + Express Pass)
+- [ ] Tokyo Disney Resort 1-Day Passport: date-based pricing, park choice, and buying before you arrive | sightseeing | tokyo (Klook: Tokyo Disney Resort 1-Day Passport)
+- [ ] teamLab Biovortex Kyoto tickets: booking window, time slots and getting there by train | sightseeing | kansai (Klook: teamLab Biovortex Kyoto)
+- [ ] Sagano Romantic Train and Hozugawa River boat: booking both for one Arashiyama day | sightseeing | kansai (Klook: Sagano Romantic Train + Hozugawa River Boat Ride)
+- [ ] Osaka Aquarium Kaiyukan and Umeda Sky Building: ticket prices vs the Osaka Amazing Pass | sightseeing | kansai (Klook: Kaiyukan + Umeda Sky Building, or Osaka Amazing Pass)
+- [ ] Mt Fuji day tour from Tokyo vs going by train and bus yourself: total cost and time compared | sightseeing | tokyo (Klook: Mt Fuji day tours)
 - [ ] Naoshima art islands by ferry from Uno or Takamatsu: ferry tickets, museum reservations and day-trip timing | sightseeing | japan -> naoshima-by-ferry-uno-takamatsu
 - [ ] Dazaifu by train from Fukuoka: Nishitetsu trains, Dazaifu Tenmangu and day-trip timing | sightseeing | japan -> dazaifu-by-train-from-fukuoka
 - [ ] Kawazu cherry blossom by train from Tokyo: Odoriko trains, timing and tickets — publish Jan 2027 or later; use official bloom information only, no forecasts | sightseeing | japan -> kawazu-cherry-blossom-by-train
