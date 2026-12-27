@@ -63,3 +63,4 @@
 - 2026-12-24 | shinkansen-green-car-vs-ordinary | Shinkansen Green Car: worth it? | -
 - 2026-12-25 | limited-express-tickets-japan | Your Suica isn't enough here | -
 - 2026-12-26 | centrair-to-nagoya-meitetsu | Centrair Airport: ¥980 or ¥1,430? | -
+- 2026-12-27 | mt-fuji-side-shinkansen-seats | Which seat sees Mt Fuji? | -
