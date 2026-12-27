@@ -106,7 +106,7 @@ Winter-first order (Ginzan/Yamadera and Otaru first), then purchase-decision top
 - [x] Mt Fuji-side shinkansen seats: which seat and direction, and how to reserve one | getting-around | japan -> mt-fuji-side-shinkansen-seats
 - [x] Limited express tickets in Japan: Eki-net and e5489 ticketless vs station machines | getting-around | japan -> limited-express-tickets-japan
 - [x] Chubu Centrair to Nagoya: Meitetsu μ-SKY vs regular trains, tickets and timing | getting-around | japan -> centrair-to-nagoya-meitetsu
-- [ ] Kinosaki Onsen by train from Kyoto or Osaka: the limited express, the onsen day pass and one-night timing | sightseeing | kansai -> kinosaki-onsen-by-train
+- [x] Kinosaki Onsen by train from Kyoto or Osaka: the limited express, the onsen day pass and one-night timing | sightseeing | kansai -> kinosaki-onsen-by-train
 - [ ] Naoshima art islands by ferry from Uno or Takamatsu: ferry tickets, museum reservations and day-trip timing | sightseeing | japan -> naoshima-by-ferry-uno-takamatsu
 - [ ] Dazaifu by train from Fukuoka: Nishitetsu trains, Dazaifu Tenmangu and day-trip timing | sightseeing | japan -> dazaifu-by-train-from-fukuoka
 - [ ] Kawazu cherry blossom by train from Tokyo: Odoriko trains, timing and tickets — publish Jan 2027 or later; use official bloom information only, no forecasts | sightseeing | japan -> kawazu-cherry-blossom-by-train
