@@ -111,7 +111,7 @@ Winter-first order (Ginzan/Yamadera and Otaru first), then purchase-decision top
 Purchase-decision topics first, each with a registered Klook product in scripts/klook_products.md. Naoshima/Dazaifu move after these; cherry-blossom lines stay Jan-gated as written.
 - [x] Universal Studios Japan Express Pass: which type to buy, when it sells out, and when the Studio Pass alone is enough | sightseeing | kansai (Klook: USJ Studio Pass + Express Pass) -> usj-express-pass-which-to-buy
 - [x] Tokyo Disney Resort 1-Day Passport: date-based pricing, park choice, and buying before you arrive | sightseeing | tokyo (Klook: Tokyo Disney Resort 1-Day Passport) -> tokyo-disney-resort-1-day-passport
-- [ ] teamLab Biovortex Kyoto tickets: booking window, time slots and getting there by train | sightseeing | kansai (Klook: teamLab Biovortex Kyoto)
+- [x] teamLab Biovortex Kyoto tickets: booking window, time slots and getting there by train | sightseeing | kansai (Klook: teamLab Biovortex Kyoto) -> teamlab-biovortex-kyoto-tickets
 - [ ] Sagano Romantic Train and Hozugawa River boat: booking both for one Arashiyama day | sightseeing | kansai (Klook: Sagano Romantic Train + Hozugawa River Boat Ride)
 - [ ] Osaka Aquarium Kaiyukan and Umeda Sky Building: ticket prices vs the Osaka Amazing Pass | sightseeing | kansai (Klook: Kaiyukan + Umeda Sky Building, or Osaka Amazing Pass)
 - [ ] Mt Fuji day tour from Tokyo vs going by train and bus yourself: total cost and time compared | sightseeing | tokyo (Klook: Mt Fuji day tours)
