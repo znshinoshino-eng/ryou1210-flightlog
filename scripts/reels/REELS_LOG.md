@@ -65,3 +65,4 @@
 - 2026-12-26 | centrair-to-nagoya-meitetsu | Centrair Airport: ¥980 or ¥1,430? | -
 - 2026-12-27 | mt-fuji-side-shinkansen-seats | Which seat sees Mt Fuji? | -
 - 2026-12-28 | tokyo-disney-resort-1-day-passport | Tokyo Disney? Know these 4 first | -
+- 2026-12-29 | teamlab-biovortex-kyoto-tickets | teamLab Kyoto: 4 things to know | -
