@@ -113,7 +113,7 @@ Purchase-decision topics first, each with a registered Klook product in scripts/
 - [x] Tokyo Disney Resort 1-Day Passport: date-based pricing, park choice, and buying before you arrive | sightseeing | tokyo (Klook: Tokyo Disney Resort 1-Day Passport) -> tokyo-disney-resort-1-day-passport
 - [x] teamLab Biovortex Kyoto tickets: booking window, time slots and getting there by train | sightseeing | kansai (Klook: teamLab Biovortex Kyoto) -> teamlab-biovortex-kyoto-tickets
 - [x] Sagano Romantic Train and Hozugawa River boat: booking both for one Arashiyama day | sightseeing | kansai (Klook: Sagano Romantic Train + Hozugawa River Boat Ride) -> sagano-train-hozugawa-boat-arashiyama-day
-- [ ] Osaka Aquarium Kaiyukan and Umeda Sky Building: ticket prices vs the Osaka Amazing Pass | sightseeing | kansai (Klook: Kaiyukan + Umeda Sky Building, or Osaka Amazing Pass)
+- [x] Osaka Aquarium Kaiyukan and Umeda Sky Building: ticket prices vs the Osaka Amazing Pass | sightseeing | kansai (Klook: Kaiyukan + Osaka Amazing Pass) -> kaiyukan-umeda-sky-building-osaka-amazing-pass
 - [ ] Mt Fuji day tour from Tokyo vs going by train and bus yourself: total cost and time compared | sightseeing | tokyo (Klook: Mt Fuji day tours)
 - [ ] Naoshima art islands by ferry from Uno or Takamatsu: ferry tickets, museum reservations and day-trip timing | sightseeing | japan -> naoshima-by-ferry-uno-takamatsu
 - [ ] Dazaifu by train from Fukuoka: Nishitetsu trains, Dazaifu Tenmangu and day-trip timing | sightseeing | japan -> dazaifu-by-train-from-fukuoka
