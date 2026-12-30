@@ -123,3 +123,8 @@
 ## 2026-12-26
 - site.js (language switcher IIFE): added `keydown` (Escape/Esc → close, `sum.focus()`) and `focusout` (relatedTarget outside box → close) listeners on `details.lang-switch`. 8 lines incl. comment. No CSS/HTML change.
 - Commands: `node --check site.js` → OK; Playwright script (lang.js, scratch): before Esc → open:true, after 8 Tabs open:true; after Esc → open:false focus on summary, after 8 Tabs open:false.
+
+## 2026-12-30
+- style.css: new block at the end — `@media (max-height: 500px) and (orientation: landscape)` sets `header.site-header { position: static }` and `scroll-margin-top: 16px` for the same heading/section/toc and focusable selectors that use 128px elsewhere. +9 lines, no other file changed (site.js untouched, no node --check needed).
+- Commands: python3 tools/qa_check.py (before/after), Playwright scripts in scratch (sticky height at 844×390, 667×375, 390×844; hash jump position; 60-Tab focus loop; screenshot compare 390/1280).
+- Results: sticky header after scroll 108→0px (844×390), 106→0px (667×375), portrait 106px unchanged; hash jump 128→16px in landscape, 128px elsewhere; 390/1280 screenshots of 2 articles byte-identical.

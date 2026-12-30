@@ -190,3 +190,11 @@ Baseline qa_check: 220 pages, 0 errors, axe 0. New articles since 12-23 all have
 **Source**: WAI-ARIA Authoring Practices disclosure/menu-button patterns (Escape closes and returns focus) and WCAG 2.2 SC 2.4.11 Focus Not Obscured — known references,
   not fetched this run (checked 2026-12-26 from prior knowledge).
 **Limits**: headless Chromium only; Safari does not focus links on click (relatedTarget null), so the fix ignores null relatedTarget.
+
+## 2026-12-30
+**Looked at (own site, local headless Chromium, photos blocked)**: top page, big-suitcase-shinkansen-160cm-rule (qa_check shots), new kaiyukan-umeda-sky-building-osaka-amazing-pass and sagano-train-hozugawa-boat-arashiyama-day at 390/1280. Baseline qa_check: 234 pages, 0 errors, axe 0. No new layout problem; new articles use the standard 2-link header.
+- New angle 1: phone held sideways (landscape). Sticky header (logo bar + section bar) measured after scrolling: 108px of 390px at 844×390 and 106px of 375px at 667×375 = **28% of the view** on EN pages (zh 62px = 16–17%); portrait 390×844 only 13%. Real phones also lose height to browser bars, so the share is higher there. Screenshot 844×390: only ~6 lines of text visible below the header.
+- New angle 2: WCAG 2.2 SC 2.5.8 target size on 3 pages × 390/1280: no non-inline target under 24×24px (only an inline "More about how we choose links" link, 19px tall, isolated → spacing exception). Nothing to fix.
+- Already handled (checked, not repeated): prefers-reduced-motion (style.css 322, 654).
+**Source**: measured only; common practice of un-sticking headers on short viewports and WCAG 1.4.10 Reflow note on sticky content — from prior knowledge, not fetched this run (checked 2026-12-30).
+**Limits**: headless Chromium; fallback fonts; real phone browser bars not simulated.

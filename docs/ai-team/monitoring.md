@@ -42,3 +42,6 @@ Not monitored continuously — checks only run on the Wed/Sat schedule.
 | 2026-12-23 after | 213 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
 | 2026-12-26 before | 220 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
 | 2026-12-26 after | 220 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
+| 2026-12-30 before | 234 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
+| 2026-12-30 after | 234 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
+Watch (since 12-30): landscape phones (≤500px tall) — header scrolls away (not sticky); portrait and desktop must stay sticky.

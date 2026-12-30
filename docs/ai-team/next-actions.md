@@ -35,3 +35,5 @@
 21. Done 12-23: sunrise-seto-izumo-sleeper-train had a 4-link header (language button off-screen on phones); fixed + style.css hides header links after the 2nd at ≤480px.
    Owner's call (scripts/ or article generator): new articles should use the standard 2-link header (Articles, About); Privacy/Contact belong in the footer. Watch new articles for non-standard headers (desktop would still show 4 links).
 22. Done 12-26: language menu closes with Escape (focus back on the EN/ZH… button) and when Tab leaves it. Watch: menu still opens/navigates by mouse and touch; P2 idea (low value): arrow-key movement inside the menu is not offered (Tab works).
+23. Done 12-30: phones held sideways — header no longer sticky when the screen is ≤500px tall (was 28% of the view). Watch: portrait/desktop still sticky.
+24. P2 (check): a quick 60-Tab loop on the Kaiyukan article at 390×844 and 1280×800 counted 1 focus stop fully under the sticky header (same before 12-30's change). Identify which element (may be a measurement artefact, e.g. element inside a collapsed box) before changing anything.

@@ -81,3 +81,6 @@ Small, safe design improvements to Flightlog Japan (style.css / site.js / shared
 
 ## 2026-12-26
 - Keyboard users: the language menu (EN ▾) now closes with the Esc key, and closes by itself when you Tab past it, so it no longer stays open over the page. Mouse and touch work as before.
+
+## 2026-12-30
+- Phones held sideways: the black header bar no longer stays fixed at the top (it used more than a quarter of the screen); it scrolls away with the page. The "↑ Contents" button still takes you back. Upright phones and computers are unchanged.

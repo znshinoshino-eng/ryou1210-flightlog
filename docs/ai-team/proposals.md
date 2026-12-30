@@ -143,3 +143,12 @@ Only one change: no other fact-based problem found this run.
 | # | Priority | Fact found | Plan | Files | Acceptance | Risk / rollback |
 |---|---|---|---|---|---|---|
 | 1 | P2 | Header language menu stays open on Escape and after Tab leaves it; the 275px menu then covers the next focused links (390 and 1280, all pages) | site.js: Escape on the switcher closes it and puts focus back on the button; `focusout` to an element outside the switcher closes it (null relatedTarget ignored → existing click-outside handler stays in charge, so Safari link clicks still work) | site.js | Escape closes + focus on button; Tab past last link closes; Shift+Tab inside keeps open; mouse/touch open, navigate, click-outside unchanged; qa_check 0 errors, axe 0; node --check OK | Low: keyboard-only change. Revert commit |
+
+## 2026-12-30
+Baseline QA: 234 pages, 0 errors, 0 overflow at 320/360/390/1280, axe 0 rules (no regressions).
+
+| # | Pri | Problem (fact) | Plan | Files | Acceptance | Risk / rollback |
+|---|---|---|---|---|---|---|
+| 1 | P2 | Phones held sideways: the sticky header uses 106–108px of a 375–390px tall view (28%) on EN pages, leaving ~6 lines of text | `@media (max-height: 500px) and (orientation: landscape)`: header `position: static`; heading/focus `scroll-margin-top` 128px → 16px there (no header to clear) | style.css | landscape 844×390/667×375: header static, anchor jump lands at 16px, no focused link hidden; portrait/desktop: header sticky, screenshots byte-identical, jumps still at 128px; language menu and "↑ Contents" work; QA 0 errors, axe 0 | landscape phones must scroll up (or use "↑ Contents") to reach the menu; short desktop windows (<500px tall) also get a non-sticky header. Revert commit |
+
+Only one change: target-size check found nothing to fix.

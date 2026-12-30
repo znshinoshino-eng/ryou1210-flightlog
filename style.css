@@ -822,3 +822,12 @@ a[href], button, summary, [tabindex="0"] { scroll-margin-top: 128px; scroll-marg
 @media (max-width: 480px) {
   nav.site-nav > a:nth-of-type(n+3) { display: none; }
 }
+
+/* ---------- 2026-12-30: phones held sideways (landscape) ---------- */
+/* on a short screen (≤500px tall) the sticky header + section bar took 28% of the view (106–108px of 375–390px);
+   there it scrolls away with the page instead, and jumps/focus no longer need the 128px gap for it */
+@media (max-height: 500px) and (orientation: landscape) {
+  header.site-header { position: static; }
+  article.post h2, article.post h3, .post-section, .toc,
+  a[href], button, summary, [tabindex="0"] { scroll-margin-top: 16px; }
+}

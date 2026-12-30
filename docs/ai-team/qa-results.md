@@ -180,3 +180,12 @@ Limits: headless Chromium only.
 | Screenshots read by lead | limited-express @390 before: menu left open over section bar/h1 during Tab; @1280 after: closed, focus ring visible on "Getting around" |
 Problems: none. Note: translated-page menu links are absolute live URLs (hreflang), so navigation was checked by href only.
 Limits: headless Chromium only (Safari behaviour reasoned from code: null relatedTarget is ignored).
+
+## 2026-12-30
+QA run by an independent sub-agent (Agent tool) plus my own checks.
+- qa_check.py after the change: 234 pages, 0 errors, 0 warnings, axe 0 rules (same as baseline).
+- Header position on index, zh/index, sagano article × 844×390, 667×375 (static) and 390×844, 1280×800, 1024×768 (sticky): 15/15 correct; no horizontal overflow anywhere.
+- 844×390: language menu opens by click; "↑ Contents" appears after scrolling and jumps to the contents box at 16px from the top; screenshots read — content fills the screen, nothing clipped.
+- Keyboard: 60 Tab stops on the Kaiyukan article at 844×390: 0 focused links hidden. Pre-existing (not caused by this change, same before): 1 stop counted as under the header at 390×844 and 1280×800 by my rough measure — see next-actions.
+- Nits from the sub-agent (non-blocking): `main#main` scroll-margin 128px not lowered (harmless, measured no effect); query also matches short desktop windows (accepted).
+- Verdict: **PASS**.
