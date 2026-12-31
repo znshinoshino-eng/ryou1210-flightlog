@@ -67,3 +67,4 @@
 - 2026-12-28 | tokyo-disney-resort-1-day-passport | Tokyo Disney? Know these 4 first | -
 - 2026-12-29 | teamlab-biovortex-kyoto-tickets | teamLab Kyoto: 4 things to know | -
 - 2026-12-30 | kaiyukan-umeda-sky-building-osaka-amazing-pass | Osaka pass + aquarium? Don't | -
+- 2026-12-31 | mt-fuji-day-tour-vs-diy-from-tokyo | Mt Fuji from Tokyo for ¥5,500? | -
