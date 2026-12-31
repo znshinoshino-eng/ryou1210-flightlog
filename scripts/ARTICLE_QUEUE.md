@@ -47,7 +47,7 @@ Why: onsen is the biggest "want next time" gap (27% did / 51% want), ski 2.9% �
 - [x] Ekiben and station food: what to eat on the shinkansen and where to buy it at big stations | first-trip | japan -> ekiben-station-food-japan
 - [x] Scenic train rides worth the trip (Sagano, Gono Line, Kurobe Gorge, Iiyama Line) | sightseeing | japan -> scenic-train-rides-japan
 - [x] Sake towns by train: Fushimi (Kyoto) and Saijo (Hiroshima) | sightseeing | japan -> sake-towns-by-train-fushimi-saijo
-- [ ] Cherry blossom 2027: how far ahead to book trains and hotels, using JMA average dates only (no forecasts) — publish Jan 2027 or later; skip and keep this line before then | first-trip | japan
+- [x] Cherry blossom 2027: how far ahead to book trains and hotels, using JMA average dates only (no forecasts) — publish Jan 2027 or later; skip and keep this line before then | first-trip | japan -> cherry-blossom-2027-booking-trains-hotels
 - [x] Himeji Castle day trip from Osaka or Kyoto: Special Rapid vs shinkansen, the 2026 ticket price, Koko-en, and which pass pays off (queue ran out 2026-12-02; added to keep the daily run going) | sightseeing | japan -> himeji-castle-day-trip-from-osaka-kyoto
 
 - [x] Green Cars on Tokyo local JR lines (Tokaido, Yokosuka, etc.): how they work | getting-around | tokyo -> green-cars-tokyo-local-jr-lines
