@@ -68,3 +68,4 @@
 - 2026-12-29 | teamlab-biovortex-kyoto-tickets | teamLab Kyoto: 4 things to know | -
 - 2026-12-30 | kaiyukan-umeda-sky-building-osaka-amazing-pass | Osaka pass + aquarium? Don't | -
 - 2026-12-31 | mt-fuji-day-tour-vs-diy-from-tokyo | Mt Fuji from Tokyo for ¥5,500? | -
+- 2027-01-01 | cherry-blossom-2027-booking-trains-hotels | Cherry blossoms? Book this first | -
