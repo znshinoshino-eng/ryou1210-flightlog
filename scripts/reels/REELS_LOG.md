@@ -69,3 +69,4 @@
 - 2026-12-30 | kaiyukan-umeda-sky-building-osaka-amazing-pass | Osaka pass + aquarium? Don't | -
 - 2026-12-31 | mt-fuji-day-tour-vs-diy-from-tokyo | Mt Fuji from Tokyo for ¥5,500? | -
 - 2027-01-01 | cherry-blossom-2027-booking-trains-hotels | Cherry blossoms? Book this first | -
+- 2027-01-02 | naoshima-by-ferry-uno-takamatsu | Naoshima? Don't book the ferry | -
