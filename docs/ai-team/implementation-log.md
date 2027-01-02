@@ -128,3 +128,7 @@
 - style.css: new block at the end — `@media (max-height: 500px) and (orientation: landscape)` sets `header.site-header { position: static }` and `scroll-margin-top: 16px` for the same heading/section/toc and focusable selectors that use 128px elsewhere. +9 lines, no other file changed (site.js untouched, no node --check needed).
 - Commands: python3 tools/qa_check.py (before/after), Playwright scripts in scratch (sticky height at 844×390, 667×375, 390×844; hash jump position; 60-Tab focus loop; screenshot compare 390/1280).
 - Results: sticky header after scroll 108→0px (844×390), 106→0px (667×375), portrait 106px unchanged; hash jump 128→16px in landscape, 128px elsewhere; 390/1280 screenshots of 2 articles byte-identical.
+
+## 2027-01-02
+- site.js (readinfo "Updated" date): locale map gains `lang === "th" ? "th-TH-u-ca-gregory"`; +1 comment line. No CSS/HTML change.
+- Commands: `node --check site.js` → OK; node Intl probe ("th" → 2570, "th-TH-u-ca-gregory" → 2027); qa_check.py before/after; Playwright screenshots (scratch shot.py) and Tab loop (tab.py).

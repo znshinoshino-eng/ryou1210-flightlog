@@ -45,3 +45,6 @@ Not monitored continuously — checks only run on the Wed/Sat schedule.
 | 2026-12-30 before | 234 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
 | 2026-12-30 after | 234 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
 Watch (since 12-30): landscape phones (≤500px tall) — header scrolls away (not sticky); portrait and desktop must stay sticky.
+| 2027-01-02 before | 238 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
+| 2027-01-02 after | 238 | 0 (360px: 0; 320px: 0) | 0 | 0 | none |
+Watch (since 01-02): Thai "Updated" date shows a 20xx year (Gregorian), other languages unchanged.

@@ -189,3 +189,13 @@ QA run by an independent sub-agent (Agent tool) plus my own checks.
 - Keyboard: 60 Tab stops on the Kaiyukan article at 844×390: 0 focused links hidden. Pre-existing (not caused by this change, same before): 1 stop counted as under the header at 390×844 and 1280×800 by my rough measure — see next-actions.
 - Nits from the sub-agent (non-blocking): `main#main` scroll-margin 128px not lowered (harmless, measured no effect); query also matches short desktop windows (accepted).
 - Verdict: **PASS**.
+
+## 2027-01-02 — verdict: PASS (合格, independent QA sub-agent + qa_check)
+| Check | Result |
+|---|---|
+| qa_check.py (320/360/390/1280), 238 pages | before and after: exit 0, 0 errors, 0 warnings, axe 0 rules |
+| Sub-agent: th contactless + jr-pass-calculator @320/360/390/1280 | readinfo "อัปเดตเมื่อ 2 ม.ค. 2027" (was 2570); no 25xx; no JS errors (only blocked external requests); no overflow |
+| Sub-agent: before/after readinfo text en, fr, de, es, zh (original site.js served via route) | identical; th differs only in the year |
+| Screenshots (th contactless @390/1280) read by sub-agent and lead | line looks normal; box height unchanged (1 line; 2 lines @320 as before) |
+Problems: none. Repro of the old issue: open any th/articles page → "Updated" line showed 25xx.
+Limits: headless Chromium, fallback Thai font.

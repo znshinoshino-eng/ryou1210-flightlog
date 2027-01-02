@@ -84,3 +84,6 @@ Small, safe design improvements to Flightlog Japan (style.css / site.js / shared
 
 ## 2026-12-30
 - Phones held sideways: the black header bar no longer stays fixed at the top (it used more than a quarter of the screen); it scrolls away with the page. The "↑ Contents" button still takes you back. Upright phones and computers are unchanged.
+
+## 2027-01-02
+- Thai pages: the "Updated" date now uses the same year style as the article text (2027, not the Buddhist-era 2570), so dates on one page no longer disagree.

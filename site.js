@@ -250,8 +250,9 @@
       var info = el("div", { "class": "readinfo" });
       info.appendChild(el("span", null, mins + " " + T.min));
       var lm = new Date(document.lastModified);
+      // th: Gregorian years (2027, not 2570), to match the "checked ... 2026" dates written in the Thai articles
       if (!isNaN(lm) && lm.getFullYear() > 2020) {
-        info.appendChild(el("span", null, T.updated + " " + lm.toLocaleDateString(lang === "en" ? "en-US" : lang === "zh" ? "zh-TW" : lang, { year: "numeric", month: "short", day: "numeric" })));
+        info.appendChild(el("span", null, T.updated + " " + lm.toLocaleDateString(lang === "en" ? "en-US" : lang === "zh" ? "zh-TW" : lang === "th" ? "th-TH-u-ca-gregory" : lang, { year: "numeric", month: "short", day: "numeric" })));
       }
       meta.insertAdjacentElement("afterend", info);
     }

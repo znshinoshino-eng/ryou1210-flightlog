@@ -198,3 +198,12 @@ Baseline qa_check: 220 pages, 0 errors, axe 0. New articles since 12-23 all have
 - Already handled (checked, not repeated): prefers-reduced-motion (style.css 322, 654).
 **Source**: measured only; common practice of un-sticking headers on short viewports and WCAG 1.4.10 Reflow note on sticky content — from prior knowledge, not fetched this run (checked 2026-12-30).
 **Limits**: headless Chromium; fallback fonts; real phone browser bars not simulated.
+
+## 2027-01-02
+**Looked at (own site, local headless Chromium, photos blocked)**: top page, new naoshima-by-ferry-uno-takamatsu, th/index and the new th/articles/contactless-credit-card-trains-japan at 390/1280. Baseline qa_check: 238 pages, 0 errors, axe 0.
+- New angle: Thai pages. The "Updated …" line that site.js adds used the Thai default calendar (Buddhist era): "อัปเดตเมื่อ 2 ม.ค. 2570", right under the article's own "ตรวจสอบเมื่อตุลาคม 2026" (Gregorian). All 15 Thai articles write years as 2026 (grep), so the same screen showed two calendars, 543 years apart.
+  `toLocaleDateString("th")` → "2 ม.ค. 2570"; `"th-TH-u-ca-gregory"` → "2 ม.ค. 2027" (Node/Chromium, measured).
+- Thai line breaking: th h1 @1280 breaks the loanword "คอนแทคเลส" as "คอนแทคเล / สบ้าง" (browser dictionary). Article text → owner's call, not changed.
+- next-actions #24 re-measured (70-Tab loop, Kaiyukan article, 390×844 and 1280×800, excluding header/section-bar items themselves): 0 focus stops under the sticky header → earlier "1 stop" was a measurement artefact. Closed.
+**Source**: measured only; Unicode CLDR calendar extension "-u-ca-gregory" (BCP 47) from prior knowledge, not fetched this run (checked 2027-01-02).
+**Limits**: headless Chromium with fallback Thai font (Loma); real phones use Thonburi / Noto Sans Thai.

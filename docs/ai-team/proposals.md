@@ -152,3 +152,11 @@ Baseline QA: 234 pages, 0 errors, 0 overflow at 320/360/390/1280, axe 0 rules (n
 | 1 | P2 | Phones held sideways: the sticky header uses 106–108px of a 375–390px tall view (28%) on EN pages, leaving ~6 lines of text | `@media (max-height: 500px) and (orientation: landscape)`: header `position: static`; heading/focus `scroll-margin-top` 128px → 16px there (no header to clear) | style.css | landscape 844×390/667×375: header static, anchor jump lands at 16px, no focused link hidden; portrait/desktop: header sticky, screenshots byte-identical, jumps still at 128px; language menu and "↑ Contents" work; QA 0 errors, axe 0 | landscape phones must scroll up (or use "↑ Contents") to reach the menu; short desktop windows (<500px tall) also get a non-sticky header. Revert commit |
 
 Only one change: target-size check found nothing to fix.
+
+## 2027-01-02
+Baseline QA: 238 pages, 0 errors, axe 0 rules (no regressions).
+
+| # | Pri | Problem (fact) | Plan | Files | Acceptance | Risk / rollback |
+|---|---|---|---|---|---|---|
+| 1 | P2 | Thai articles show "Updated 2 ม.ค. 2570" (Buddhist year) next to "checked October 2026" in the article text: two calendars on one screen | site.js readinfo: locale `th-TH-u-ca-gregory` for th only | site.js | th readinfo shows 20xx, no 25xx; en/fr/de/es/zh text identical before/after; no overflow 320/360/390; qa_check 0 errors, axe 0; node --check OK | Very low; browsers that ignore the calendar tag fall back to the old output. Revert commit |
+Held: Thai h1 mid-word break (article text, owner's call); Thai heading line-height 1.08 (needs real Thai fonts to judge).
