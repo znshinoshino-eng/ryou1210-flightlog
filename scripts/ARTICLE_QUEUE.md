@@ -116,5 +116,5 @@ Purchase-decision topics first, each with a registered Klook product in scripts/
 - [x] Osaka Aquarium Kaiyukan and Umeda Sky Building: ticket prices vs the Osaka Amazing Pass | sightseeing | kansai (Klook: Kaiyukan + Osaka Amazing Pass) -> kaiyukan-umeda-sky-building-osaka-amazing-pass
 - [x] Mt Fuji day tour from Tokyo vs going by train and bus yourself: total cost and time compared | sightseeing | tokyo (Klook: Mt Fuji day tours) -> mt-fuji-day-tour-vs-diy-from-tokyo
 - [x] Naoshima art islands by ferry from Uno or Takamatsu: ferry tickets, museum reservations and day-trip timing | sightseeing | japan -> naoshima-by-ferry-uno-takamatsu
-- [ ] Dazaifu by train from Fukuoka: Nishitetsu trains, Dazaifu Tenmangu and day-trip timing | sightseeing | japan -> dazaifu-by-train-from-fukuoka
+- [x] Dazaifu by train from Fukuoka: Nishitetsu trains, Dazaifu Tenmangu and day-trip timing | sightseeing | japan -> dazaifu-by-train-from-fukuoka
 - [ ] Kawazu cherry blossom by train from Tokyo: Odoriko trains, timing and tickets — publish Jan 2027 or later; use official bloom information only, no forecasts | sightseeing | japan -> kawazu-cherry-blossom-by-train
